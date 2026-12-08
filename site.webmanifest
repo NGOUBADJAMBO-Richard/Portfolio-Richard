@@ -1,7 +1,7 @@
 {
-  "name": "Richard NGOUBADJAMBO — Ingénieur Fullstack & Mobile",
+  "name": "Richard NGOUBADJAMBO — CTO & Ingénieur Fullstack",
   "short_name": "Richard N.",
-  "description": "Portfolio de Richard NGOUBADJAMBO, Ingénieur Fullstack & Mobile et Chef de Projet IT, freelance à Libreville et à distance.",
+  "description": "Portfolio de Richard NGOUBADJAMBO, Directeur Technique (CTO) de Sporting 241, ingénieur fullstack & mobile et fondateur de M.G.N CodeWave, à Libreville.",
   "lang": "fr",
   "start_url": ".",
   "scope": ".",
@@ -21,6 +21,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
