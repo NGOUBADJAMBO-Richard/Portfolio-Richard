@@ -421,13 +421,16 @@ nav.scrolled {
 }
 
 /* Le CSS choisit l'icone selon le theme : ecrire ici en JS effacerait le SVG. */
+/* Les deux icones sont superposees : le changement se fait en fondu + flou
+   (voir section 20), sans saut de mise en page. */
+#themeToggle {
+  display: inline-grid;
+  place-items: center;
+}
 #themeToggle .icon {
+  grid-area: 1 / 1;
   width: 17px;
   height: 17px;
-}
-:root[data-theme="dark"] #themeToggle .icon-moon,
-:root[data-theme="light"] #themeToggle .icon-sun {
-  display: none;
 }
 
 .hamburger {
@@ -3422,4 +3425,589 @@ footer > .container::before {
     border-radius: 32px;
     filter: blur(20px);
   }
+}
+
+/* =====================================================================
+   20. MISE A JOUR DECEMBRE 2026 — conversion, etudes de cas, UX
+   Composants ajoutes : bouton large (Fitts), promesse de reponse, cartes
+   projet illustrees, etudes de cas, CTA collant mobile, bandeau
+   analytics. Micro-interactions : pulsation au clic, fondu + flou des
+   icones, accordeons qui s'agrandissent en place, revelation par masque,
+   flou derriere les fenetres, effet elastique en fin de liste.
+   Tout ce qui bouge est neutralise par prefers-reduced-motion.
+   ===================================================================== */
+
+/* ---- Loi de Fitts : le bouton principal est le plus grand ---- */
+.btn-lg {
+  min-height: 52px;
+  padding: 15px 30px;
+  font-size: 1rem;
+  border-radius: calc(var(--radius) + 4px);
+}
+.btn-primary,
+.btn-secondary,
+.mobile-cta-icon,
+.toggle-btn,
+.filter-tab {
+  position: relative;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+/* Retour immediat (< 100 ms) avant meme la pulsation. */
+.btn-primary:active,
+.btn-secondary:active,
+.mobile-cta-icon:active,
+.filter-tab:active,
+.toggle-btn:active {
+  transform: scale(0.97);
+  transition: transform 0.08s ease;
+}
+/* ---- Pulsation au clic (onde posee par ux.js) ---- */
+.ux-pulse {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background: currentColor;
+  opacity: 0.28;
+  transform: translate(-50%, -50%) scale(0);
+  animation: ux-pulse 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+@keyframes ux-pulse {
+  to {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+.text-link {
+  color: var(--accent-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.text-link:hover {
+  text-decoration-thickness: 2px;
+}
+.hero-cv {
+  display: inline-block;
+  margin-top: var(--s3);
+  font-size: 0.88rem;
+}
+
+/* ---- Promesse de delai de reponse ---- */
+.response-promise {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: var(--s2);
+  margin-top: var(--s4);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+.response-promise .icon {
+  width: 16px;
+  height: 16px;
+  color: var(--accent-ink);
+}
+.response-promise--lg {
+  margin: 0 0 var(--s4);
+  padding: 10px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ---- Cartes projet illustrees ---- */
+.project-thumb--img {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  overflow: hidden;
+  background: #000c30;
+}
+.project-thumb--img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.project-card:hover .project-thumb--img img {
+  transform: scale(1.03);
+}
+.project-badge {
+  align-self: flex-start;
+  margin: 2px 0 var(--s2);
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--accent);
+  color: var(--accent-on);
+}
+.modal-thumb--img {
+  width: 100%;
+  margin-bottom: var(--s3);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+.modal-thumb--img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---- Etudes de cas ---- */
+.cases-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s5);
+}
+.case-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+.case-media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #000c30;
+}
+.case-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.case-media--icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-ink);
+  background: color-mix(in srgb, var(--surface-2) 70%, transparent);
+}
+.case-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding: var(--s5);
+  flex: 1;
+}
+.case-body .text-link {
+  margin-top: auto;
+  padding-top: var(--s2);
+}
+.case-kicker {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+.case-title {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.case-text {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+.cases-more {
+  margin-top: var(--s6);
+  text-align: center;
+}
+@media (max-width: 900px) {
+  /* Liste horizontale au pouce, avec effet elastique en butee (ux.js). */
+  .cases-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    padding-bottom: var(--s3);
+    scrollbar-width: thin;
+  }
+  .case-card {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
+  }
+}
+
+/* ---- Photo d'equipe ---- */
+.team-photo {
+  margin-top: var(--s8);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.team-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.team-photo figcaption {
+  padding-top: var(--s3);
+  font-size: 0.85rem;
+  color: var(--ink-2);
+}
+
+/* ---- Pied de page : liens internes ---- */
+.footer-links {
+  flex-wrap: wrap;
+}
+
+/* ---- Revelation des images par masque (clip-path) ---- */
+/* Masque pose seulement quand ux.js est charge : sans JS, rien n'est cache. */
+.ux .mask-reveal {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.ux .mask-reveal.is-revealed {
+  clip-path: inset(0 0 0 0);
+}
+
+/* ---- Icones : fondu + leger flou au changement ---- */
+#themeToggle .icon {
+  transition:
+    opacity 0.28s ease,
+    filter 0.28s ease,
+    transform 0.28s ease;
+}
+:root[data-theme="dark"] #themeToggle .icon-moon,
+:root[data-theme="light"] #themeToggle .icon-sun {
+  opacity: 0;
+  filter: blur(3px);
+  transform: scale(0.8) rotate(-20deg);
+}
+.icon-swap {
+  animation: icon-swap 0.32s ease;
+}
+@keyframes icon-swap {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+    transform: scale(0.85);
+  }
+}
+.faq-q::after {
+  transition:
+    transform 0.3s ease,
+    border-color 0.2s ease,
+    filter 0.3s ease,
+    opacity 0.3s ease;
+}
+.faq-item.is-toggling .faq-q::after {
+  filter: blur(1.5px);
+  opacity: 0.5;
+}
+
+/* ---- Accordeons : s'agrandissent en place (animation par ux.js) ---- */
+.faq-item {
+  overflow: hidden;
+}
+.faq-item .faq-a {
+  transition: opacity 0.3s ease;
+}
+.faq-item:not([open]) .faq-a {
+  opacity: 0;
+}
+
+/* ---- Fenetre modale : flou d'arriere-plan marque ---- */
+.modal-overlay {
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
+}
+.modal-overlay.open .modal-box.ux-grow {
+  animation: none;
+}
+.modal-overlay.closing {
+  animation: fade-out 0.22s ease forwards;
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+.modal-box {
+  overscroll-behavior: contain;
+}
+
+/* ---- Effet elastique (butee de liste) ---- */
+.is-elastic {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ---- CTA collant mobile ---- */
+.mobile-cta {
+  display: none;
+}
+@media (max-width: 768px) {
+  .mobile-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 250;
+    display: flex;
+    gap: var(--s2);
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--rule);
+    transform: translateY(110%);
+    transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  .mobile-cta.visible {
+    transform: none;
+  }
+  .mobile-cta-main {
+    flex: 1;
+    justify-content: center;
+    min-height: 52px;
+    font-size: 1rem;
+  }
+  .mobile-cta-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid var(--rule-strong);
+    border-radius: calc(var(--radius) + 4px);
+    color: var(--ink);
+  }
+  /* Le CTA collant remplace la pastille WhatsApp et le bouton haut de page. */
+  .wa-fab,
+  .scroll-top {
+    display: none !important;
+  }
+  body {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  /* CTA visibles sans defiler : le texte passe avant la photo. */
+  .hero-ctas .btn-primary {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
+
+/* ---- Bandeau de consentement analytics ---- */
+.consent {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  z-index: 400;
+  width: min(560px, calc(100% - 24px));
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s4);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-modal);
+  font-size: 0.85rem;
+  color: var(--ink-2);
+}
+.consent p {
+  flex: 1 1 260px;
+  margin: 0;
+}
+.consent-actions {
+  display: flex;
+  gap: var(--s2);
+}
+@media (max-width: 768px) {
+  .consent {
+    bottom: calc(86px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ---- Pages secondaires (etudes de cas, merci, confidentialite) ---- */
+.page-hero {
+  padding: calc(var(--s10) + 8px) 0 var(--s7);
+}
+.page-hero .section-title {
+  margin-top: var(--s3);
+}
+.breadcrumb {
+  font-size: 0.8rem;
+  color: var(--ink-2);
+}
+.breadcrumb a {
+  color: var(--ink-2);
+}
+.breadcrumb a:hover {
+  color: var(--accent-ink);
+}
+.prose {
+  max-width: 72ch;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+.prose h2 {
+  margin: var(--s7) 0 var(--s3);
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+.prose h3 {
+  margin: var(--s5) 0 var(--s2);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.prose p,
+.prose ul {
+  margin-bottom: var(--s4);
+}
+.prose ul {
+  padding-left: 1.2em;
+}
+.prose li {
+  margin-bottom: var(--s2);
+}
+.case-study {
+  padding: var(--s8) 0;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 80px;
+}
+.case-study-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--s7);
+  align-items: start;
+}
+.case-study-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--rule);
+}
+.case-facts {
+  display: grid;
+  gap: var(--s4);
+}
+.case-fact dt {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+.case-fact dd {
+  margin: 4px 0 0;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+.page-cta {
+  padding: var(--s8) 0 var(--s9);
+  text-align: center;
+}
+.page-cta .hero-ctas {
+  justify-content: center;
+}
+@media (max-width: 900px) {
+  .case-study-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mask-reveal {
+    clip-path: none !important;
+    transition: none;
+  }
+  .ux-pulse,
+  .icon-swap {
+    animation: none !important;
+    display: none;
+  }
+  .is-elastic {
+    transition: none;
+  }
+}
+
+/* ---- Navigation : etat actif lisible + CTA en bouton ---- */
+.nav-links a[aria-current="page"] {
+  color: var(--ink);
+}
+.nav-links a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+.nav-links a[aria-current="true"],
+.nav-links a[aria-current="page"],
+.mobile-menu a[aria-current="page"] {
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.mobile-menu a[aria-current="page"],
+.mobile-menu a[aria-current="true"] {
+  border-left: 2px solid var(--accent);
+  padding-left: 10px;
+}
+.nav-links .nav-cta {
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-on) !important;
+}
+.nav-links .nav-cta::after {
+  display: none;
+}
+.nav-links .nav-cta:hover {
+  filter: brightness(0.92);
+}
+
+/* ---- Hero : CTA visibles sans defiler, des 1280x720 ---- */
+@media (min-width: 769px) {
+  #hero {
+    padding: calc(68px + var(--s7)) 0 var(--s8);
+  }
+  .hero-title {
+    font-size: clamp(2.4rem, 4.4vw, 3.9rem);
+    margin-bottom: var(--s5);
+  }
+  .hero-subtitle {
+    margin-bottom: var(--s4);
+  }
+}
+@media (min-width: 769px) and (max-height: 820px) {
+  #hero {
+    padding-top: calc(68px + var(--s5));
+  }
+  .hero-title {
+    font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  }
+}
+
+/* ---- Seuil de Doherty : les CTA du hero repondent en moins de 400 ms ----
+   L'entree en cascade est conservee pour le titre, mais les boutons
+   d'action ne doivent pas attendre pres d'une seconde. */
+#hero .hero-ctas,
+#hero .response-promise {
+  animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+.page-hero .hero-ctas,
+.page-cta .hero-ctas {
+  animation: none;
+}
+.page-hero .hero-ctas {
+  margin-top: var(--s5);
 }

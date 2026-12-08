@@ -54,6 +54,40 @@ Portfolio-Richard/
 └── vercel.json           Réécriture de toutes les routes vers index.html
 ```
 
+## Mise à jour de décembre 2026
+
+### Pages
+
+| URL                 | Fichier                | Rôle                                                         |
+| ------------------- | ---------------------- | ------------------------------------------------------------ |
+| `/`                 | `index.html`           | Accueil bilingue (projets, études de cas, FAQ, contact)      |
+| `/etudes-de-cas`    | `etudes-de-cas.html`   | Trois études de cas détaillées                               |
+| `/merci`            | `merci.html`           | Page de remerciement après le formulaire (noindex)          |
+| `/confidentialite`  | `confidentialite.html` | Politique de confidentialité + modification du consentement |
+| toute autre URL     | `404.html`             | Page 404 personnalisée (Vercel, GitHub Pages et `npm start`) |
+
+Les pages secondaires sont du HTML statique, à modifier directement. Elles
+partagent `css/styles.css`, `js/page.js`
+(thème, menu), `js/ux.js` et `js/analytics.js`.
+
+### À configurer
+
+- **Google Analytics** : remplacer `G-XXXXXXXXXX` dans `js/analytics.js`. Tant
+  que l'ID est le modèle, rien n'est chargé. GA ne se charge qu'après
+  consentement.
+- **Photo d'équipe** : déposer `assets/images/equipe-mgn.webp` et retirer
+  `hidden` sur `<figure class="team-photo">` (section Mon Agence).
+- **Avis clients** : un modèle commenté suit la recommandation dans
+  `#testimonial`. N'y mettre que de vrais avis, avec l'accord du client.
+
+### Micro-interactions (`js/ux.js`)
+
+Pulsation au clic, accordéons qui s'agrandissent en place, fenêtre projet
+qui grandit depuis la carte, fondu + flou au changement d'icône, effet
+élastique en fin de liste, images révélées par masque, CTA collant mobile,
+préchargement des pages internes au survol. Tout est coupé si
+`prefers-reduced-motion` est actif.
+
 ## Sections de la page
 
 Ordre réel dans `index.html`. Source de vérité : `metadata.json`, champ

@@ -60,7 +60,7 @@
     "url": "https://portfolio-richard.vercel.app",
     "title": "Richard NGOUBADJAMBO — Ingénieur Fullstack & Mobile",
     "description": "Je conçois et livre des solutions digitales complètes — du backend robuste aux interfaces mobiles élégantes.",
-    "image": "https://portfolio-richard.vercel.app/assets/images/richard.jpg",
+    "image": "https://portfolio-richard.vercel.app/assets/images/richard-800.jpg",
     "image_width": 1200,
     "image_height": 630,
     "image_alt": "Richard NGOUBADJAMBO - Ingénieur Fullstack & Mobile",
@@ -77,7 +77,7 @@
     "url": "https://portfolio-richard.vercel.app",
     "title": "Richard NGOUBADJAMBO — Ingénieur Fullstack & Mobile",
     "description": "Je conçois et livre des solutions digitales complètes — du backend robuste aux interfaces mobiles élégantes.",
-    "image": "https://portfolio-richard.vercel.app/assets/images/richard.jpg",
+    "image": "https://portfolio-richard.vercel.app/assets/images/richard-800.jpg",
     "image_alt": "Richard NGOUBADJAMBO"
   },
   "linkedin": {
@@ -85,7 +85,7 @@
     "url": "https://portfolio-richard.vercel.app",
     "title": "Richard NGOUBADJAMBO — Ingénieur Fullstack & Mobile",
     "description": "Portfolio professionnel complet - solutions digitales complètes.",
-    "image": "https://portfolio-richard.vercel.app/assets/images/richard.jpg"
+    "image": "https://portfolio-richard.vercel.app/assets/images/richard-800.jpg"
   },
   "tech": {
     "frontend": {
@@ -164,7 +164,7 @@
     {
       "id": "projects",
       "title": "Projets",
-      "content": "Seize projets filtrables avec modales détaillées"
+      "content": "Vingt projets filtrables avec modales détaillées"
     },
     {
       "id": "github-dashboard",
@@ -277,6 +277,56 @@
     }
   ],
   "projects": [
+    {
+      "id": "p20",
+      "name": "Sporting 241 — Site officiel",
+      "description": "Sporting 241 est une entreprise gabonaise de développement par le sport : clubs (Big Man TKD), événements (Weekend Cup 2026), boutique en ligne Baob Sport et d'autres pôles en préparation. En tant que Directeur Technique, j'ai conçu et livré le site officiel : un parcours mobile-first qui transforme la visite en inscription ou en prise de contact.",
+      "category": "client",
+      "technologies": [
+        "Next.js",
+        "Mobile-first",
+        "SEO",
+        "WhatsApp"
+      ],
+      "link": "https://sporting241.vercel.app/"
+    },
+    {
+      "id": "p21",
+      "name": "Sporting 241 — Solution événementielle",
+      "description": "Solution digitale de gestion d'événements sportifs, construite pour la Weekend Cup 2026 : un tournoi de football amateur sur trois week-ends, avec 30 équipes réparties en deux catégories (U7 à U15 et U16 à U23). L'outil centralise les inscriptions, les équipes et le calendrier.",
+      "category": "client",
+      "technologies": [
+        "Application web",
+        "Gestion d’événements",
+        "Inscriptions",
+        "Dashboard"
+      ],
+      "link": "https://event-sport-demo.vercel.app/"
+    },
+    {
+      "id": "p22",
+      "name": "Cabinet dentaire — PWA de gestion",
+      "description": "Progressive Web App de gestion de cabinet dentaire, en cours de réalisation depuis septembre 2026. Je pilote le projet et conçois la solution en équipe avec Claude Code.",
+      "category": "web",
+      "technologies": [
+        "PWA",
+        "React",
+        "Gestion de projet",
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Carnet de Santé — Design web",
+      "description": "Application web interactive de carnet de santé pour adultes (décembre 2025 – février 2026) : design web des parcours et des interfaces, et gestion de projet web.",
+      "category": "branding",
+      "technologies": [
+        "Design web",
+        "UX",
+        "Figma",
+        "Gestion de projet"
+      ]
+    },
     {
       "id": "p7",
       "name": "Gabonova — Plateforme immobilière",
@@ -530,7 +580,7 @@
   },
   "stats": {
     "experience": "3+",
-    "projects": "16",
+    "projects": "20",
     "domains": "6",
     "agency": 1,
     "languagesSpoken": [
@@ -577,9 +627,9 @@
   ],
   "metadata": {
     "created": "2024-01-15",
-    "updated": "2026-09-30",
+    "updated": "2026-12-08",
     "version": "1.0.0",
-    "lastReviewDate": "2026-09-30",
-    "nextReviewDate": "2026-12-29"
+    "lastReviewDate": "2026-12-08",
+    "nextReviewDate": "2027-03-08"
   }
 }

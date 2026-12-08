@@ -1,32 +1,21 @@
-# Robots.txt - Portfolio Richard NGOUBADJAMBO
-# https://portfolio-richard.vercel.app/robots.txt
-# 
-# Reference: https://www.robotstxt.org/
+# robots.txt — Portfolio de Richard NGOUBADJAMBO
+# Indique aux moteurs de recherche ce qu'ils peuvent explorer.
+# Les pages utilitaires (merci, 404) portent aussi <meta name="robots" content="noindex">.
 
 User-agent: *
 Allow: /
-Disallow: /api/
-Disallow: /.env
+Disallow: /merci
+Disallow: /merci.html
+Disallow: /404.html
+Disallow: /tools/
 Disallow: /node_modules/
+Disallow: /server.js
+Disallow: /package.json
 Disallow: /package-lock.json
+Disallow: /.env
 
-# Google specific
-User-agent: Googlebot
-Allow: /
-Crawl-delay: 0
-
-# Bing specific
-User-agent: Bingbot
-Allow: /
-Crawl-delay: 1
-
-# Delay for other bots
-User-agent: *
-Crawl-delay: 2
-
-# Sitemap location
-Sitemap: https://portfolio-richard.vercel.app/sitemap.xml
-
-# Archive.org
+# Archive.org : pas d'archivage du portfolio
 User-agent: archive.org_bot
 Disallow: /
+
+Sitemap: https://portfolio-richard.vercel.app/sitemap.xml
