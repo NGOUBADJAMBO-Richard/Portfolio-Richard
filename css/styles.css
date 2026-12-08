@@ -4462,3 +4462,45 @@ body.subpage main {
 .aurora span:nth-child(3) { background: radial-gradient(circle closest-side, var(--aurora-3), transparent); }
 .aurora span:nth-child(4) { background: radial-gradient(circle closest-side, var(--aurora-4), transparent); }
 .aurora span:nth-child(5) { background: radial-gradient(circle closest-side, var(--aurora-5), transparent); }
+
+/* =====================================================================
+   26. DENSITE SUR GRAND ECRAN
+   Sur PC, la colonne A propos restait vide a cote d'un parcours tres
+   long, et les sections laissaient de grands blancs. On elargit la page
+   sur les ecrans larges, on resserre les marges verticales et on
+   equilibre les colonnes. Le mobile n'est pas touche (< 1025 px).
+   ===================================================================== */
+@media (min-width: 1025px) {
+  section { padding: clamp(72px, 6.5vw, 112px) 0; }
+  section > .container > .section-header { margin-bottom: var(--s7); }
+
+  /* A propos : deux colonnes egales, la formation passe a gauche */
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s8);
+    align-items: start;
+  }
+  .about-timeline { padding-top: 0; }
+  .about-timeline .tl-desc { max-width: 62ch; }
+
+  /* FAQ : titre a gauche, questions a droite */
+  #faq .container {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: var(--s8);
+    align-items: start;
+  }
+  #faq .container > .section-header {
+    display: block;
+    margin-bottom: 0;
+  }
+  #faq .faq-list { max-width: none; margin: 0; }
+}
+
+@media (min-width: 1500px) {
+  :root { --page: 1360px; --gutter: 40px; }
+  #testimonial .container { max-width: 960px; }
+}
+@media (min-width: 1800px) {
+  :root { --page: 1480px; }
+}
