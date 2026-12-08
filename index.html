@@ -5,8 +5,8 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
-<title>Richard NGOUBADJAMBO — Ingénieur Fullstack &amp; Mobile | Portfolio</title>
-<meta name="description" content="Portfolio de Richard NGOUBADJAMBO, Ingénieur Fullstack &amp; Mobile et Chef de Projet IT, freelance disponible à Libreville et à distance. Seize projets livrés : PWA React / Node.js / PostgreSQL, super-app Flutter, e-commerce, SaaS et documentation technique."/>
+<title>Richard NGOUBADJAMBO — CTO &amp; Ingénieur Fullstack à Libreville</title>
+<meta name="description" content="Richard NGOUBADJAMBO, Directeur Technique (CTO) de Sporting 241 et ingénieur fullstack &amp; mobile à Libreville. Sites, PWA et apps Flutter pour PME gabonaises. Réponse sous 24 h."/>
 <meta name="keywords" content="ingénieur fullstack, développeur mobile flutter, chef de projet IT, freelance Gabon, PWA React, Node.js, PostgreSQL, Firebase Firestore, gestion de projet agile, cahier des charges, e-commerce Stripe, e-learning, solutions digitales, MGN CodeWave, Libreville Gabon"/>
 <meta name="author" content="Richard NGOUBADJAMBO"/>
 <meta name="creator" content="Richard NGOUBADJAMBO"/>
@@ -31,13 +31,13 @@
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://portfolio-richard.vercel.app"/>
-<meta property="og:title" content="Richard NGOUBADJAMBO — Ingénieur Fullstack & Mobile"/>
-<meta property="og:description" content="Ingénieur Fullstack &amp; Mobile et Chef de Projet IT, freelance disponible immédiatement. Je pilote les produits de bout en bout — cahier des charges, UX, développement React / Node.js / Flutter, tests, déploiement et suivi de performance."/>
+<meta property="og:title" content="Richard NGOUBADJAMBO — Directeur Technique &amp; Ingénieur Fullstack"/>
+<meta property="og:description" content="CTO de Sporting 241, fondateur de M.G.N CodeWave. Je conçois et pilote sites, PWA et applications mobiles pour les PME du Gabon et d’Afrique francophone."/>
 <meta property="og:image" content="https://portfolio-richard.vercel.app/assets/images/og-cover.jpg"/>
 <meta property="og:image:type" content="image/jpeg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="Richard NGOUBADJAMBO - Ingénieur Fullstack & Mobile"/>
+<meta property="og:image:alt" content="Portrait de Richard NGOUBADJAMBO, Directeur Technique de Sporting 241 et ingénieur fullstack &amp; mobile à Libreville"/>
 <meta property="og:site_name" content="Portfolio Richard"/>
 <meta property="og:locale" content="fr_FR"/>
 <meta property="og:locale:alternate" content="en_US"/>
@@ -45,10 +45,10 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:url" content="https://portfolio-richard.vercel.app"/>
-<meta name="twitter:title" content="Richard NGOUBADJAMBO — Ingénieur Fullstack & Mobile"/>
-<meta name="twitter:description" content="Ingénieur Fullstack &amp; Mobile et Chef de Projet IT, freelance disponible. Pilotage produit de bout en bout : PWA React / Node.js, super-app Flutter, sprints agiles."/>
+<meta name="twitter:title" content="Richard NGOUBADJAMBO — Directeur Technique &amp; Ingénieur Fullstack"/>
+<meta name="twitter:description" content="CTO de Sporting 241 et fondateur de M.G.N CodeWave : sites, PWA et apps Flutter pour PME au Gabon. Réponse sous 24 h ouvrées."/>
 <meta name="twitter:image" content="https://portfolio-richard.vercel.app/assets/images/og-cover.jpg"/>
-<meta name="twitter:image:alt" content="Richard NGOUBADJAMBO"/>
+<meta name="twitter:image:alt" content="Portrait de Richard NGOUBADJAMBO, ingénieur fullstack &amp; mobile à Libreville"/>
 <meta name="twitter:creator" content="@ngoubadjambo"/>
 
 <!-- LinkedIn -->
@@ -71,6 +71,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 
 <!-- Stylesheet -->
+<script>
+/* Theme applique avant le rendu (main.js est differe) : pas de flash clair -> sombre. */
+(function(){try{var p=JSON.parse(localStorage.getItem("portfolio-richard:prefs")||"{}");var t=p.theme==="light"||p.theme==="dark"?p.theme:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+</script>
+<link rel="preload" as="image" href="assets/images/richard-800.webp" type="image/webp" fetchpriority="high"/>
 <link rel="stylesheet" href="css/styles.css"/>
 <!-- DONNEES STRUCTUREES — generees depuis metadata.json et la FAQ de la page -->
 <script type="application/ld+json">
@@ -81,10 +86,10 @@
       "@type": "Person",
       "@id": "https://portfolio-richard.vercel.app/#person",
       "name": "Richard NGOUBADJAMBO",
-      "jobTitle": "Ingénieur Fullstack & Mobile — Chef de Projet IT",
+      "jobTitle": "Directeur Technique (CTO) — Ingénieur Fullstack & Mobile",
       "description": "Ingénieur Informatique & Réseaux. Pilotage de solutions digitales de l'analyse des besoins à la mise en production : web, mobile et PWA.",
       "url": "https://portfolio-richard.vercel.app",
-      "image": "https://portfolio-richard.vercel.app/assets/images/richard.jpg",
+      "image": "https://portfolio-richard.vercel.app/assets/images/richard-800.jpg",
       "email": "mailto:contact@mgncodewavedev.com",
       "address": {
         "@type": "PostalAddress",
@@ -124,15 +129,94 @@
         "Gestion de projet agile",
         "Scrum"
       ],
-      "worksFor": {
-        "@type": "Organization",
-        "name": "M.G.N CodeWave",
-        "url": "https://codewave-psi.vercel.app/"
-      },
+      "worksFor": [
+        {
+          "@type": "SportsOrganization",
+          "name": "Sporting 241",
+          "url": "https://sporting241.vercel.app/"
+        },
+        {
+          "@id": "https://portfolio-richard.vercel.app/#business"
+        }
+      ],
       "sameAs": [
         "https://github.com/NGOUBADJAMBO-Richard",
         "https://www.linkedin.com/in/richard-ngoubadjambo-239244325/",
         "https://ngoubadjambo-richard.github.io/Portfolio-Richard/"
+      ]
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://portfolio-richard.vercel.app/#business",
+      "name": "M.G.N CodeWave — Solutions Digitales",
+      "description": "Studio digital à Libreville : sites web, PWA, applications mobiles Flutter et gestion de projet IT pour PME et startups du Gabon et d'Afrique francophone.",
+      "url": "https://portfolio-richard.vercel.app",
+      "image": "https://portfolio-richard.vercel.app/assets/images/og-cover.jpg",
+      "logo": "https://portfolio-richard.vercel.app/assets/images/mgn-logo.png",
+      "telephone": "+241 66 19 89 18",
+      "email": "mbouandagnanga18@gmail.com",
+      "founder": {
+        "@id": "https://portfolio-richard.vercel.app/#person"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Libreville",
+        "addressRegion": "Estuaire",
+        "addressCountry": "GA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 0.4162,
+        "longitude": 9.4673
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Libreville"
+        },
+        {
+          "@type": "Country",
+          "name": "Gabon"
+        },
+        {
+          "@type": "Place",
+          "name": "Afrique francophone"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      ],
+      "priceRange": "80 000 – 300 000+ FCFA",
+      "currenciesAccepted": "XAF",
+      "knowsLanguage": [
+        "fr",
+        "en"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+241 74 67 67 41",
+        "availableLanguage": [
+          "French",
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://codewave-psi.vercel.app/"
       ]
     },
     {
@@ -152,11 +236,65 @@
       "@type": "ItemList",
       "@id": "https://portfolio-richard.vercel.app/#projects",
       "name": "Projets livrés",
-      "numberOfItems": 16,
+      "numberOfItems": 20,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Sporting 241 — Site officiel",
+            "description": "Sporting 241 est une entreprise gabonaise de développement par le sport : clubs (Big Man TKD), événements (Weekend Cup 2026), boutique en ligne Baob Sport et d'autres pôles en préparation. En tant que Directeur Technique, j'ai conçu et livré le site officiel : un parcours mobile-first qui transforme la visite en inscription ou en prise de contact.",
+            "keywords": "Next.js, Mobile-first, SEO, WhatsApp",
+            "creator": {
+              "@id": "https://portfolio-richard.vercel.app/#person"
+            },
+            "url": "https://sporting241.vercel.app/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Sporting 241 — Solution événementielle",
+            "description": "Solution digitale de gestion d'événements sportifs, construite pour la Weekend Cup 2026 : un tournoi de football amateur sur trois week-ends, avec 30 équipes réparties en deux catégories (U7 à U15 et U16 à U23). L'outil centralise les inscriptions, les équipes et le calendrier.",
+            "keywords": "Application web, Gestion d’événements, Inscriptions, Dashboard",
+            "creator": {
+              "@id": "https://portfolio-richard.vercel.app/#person"
+            },
+            "url": "https://event-sport-demo.vercel.app/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Cabinet dentaire — PWA de gestion",
+            "description": "Progressive Web App de gestion de cabinet dentaire, en cours de réalisation depuis septembre 2026. Je pilote le projet et conçois la solution en équipe avec Claude Code.",
+            "keywords": "PWA, React, Gestion de projet, Claude Code",
+            "creator": {
+              "@id": "https://portfolio-richard.vercel.app/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Carnet de Santé — Design web",
+            "description": "Application web interactive de carnet de santé pour adultes (décembre 2025 – février 2026) : design web des parcours et des interfaces, et gestion de projet web.",
+            "keywords": "Design web, UX, Figma, Gestion de projet",
+            "creator": {
+              "@id": "https://portfolio-richard.vercel.app/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
           "item": {
             "@type": "CreativeWork",
             "name": "Gabonova — Plateforme immobilière",
@@ -169,7 +307,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 6,
           "item": {
             "@type": "CreativeWork",
             "name": "AHPAM AssetView — Gestion locative bilingue",
@@ -182,7 +320,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 7,
           "item": {
             "@type": "CreativeWork",
             "name": "Delta Manga Sécurité — Site vitrine & pilotage",
@@ -195,7 +333,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 8,
           "item": {
             "@type": "CreativeWork",
             "name": "Waz'UP — Super-app Flutter",
@@ -208,7 +346,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 9,
           "item": {
             "@type": "CreativeWork",
             "name": "App Mobile Flutter — LEBONWAZ",
@@ -221,7 +359,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 10,
           "item": {
             "@type": "CreativeWork",
             "name": "H2P Group — Écosystème digital complet",
@@ -234,7 +372,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 11,
           "item": {
             "@type": "CreativeWork",
             "name": "LMS Platform — Gestion des prospects",
@@ -248,7 +386,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 12,
           "item": {
             "@type": "CreativeWork",
             "name": "Le Bon Waz — Plateforme e-commerce",
@@ -261,7 +399,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 13,
           "item": {
             "@type": "CreativeWork",
             "name": "English Fun Club — Plateforme gamifiée",
@@ -275,7 +413,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 10,
+          "position": 14,
           "item": {
             "@type": "CreativeWork",
             "name": "Découvre qui tu es — Tests de personnalité",
@@ -289,7 +427,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 11,
+          "position": 15,
           "item": {
             "@type": "CreativeWork",
             "name": "Lampe À Mes Pieds — Site éditorial",
@@ -303,7 +441,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 12,
+          "position": 16,
           "item": {
             "@type": "CreativeWork",
             "name": "Grâce Déployée — Site communautaire",
@@ -317,7 +455,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 13,
+          "position": 17,
           "item": {
             "@type": "CreativeWork",
             "name": "API Airtel Money — Documentation d'intégration",
@@ -331,7 +469,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 14,
+          "position": 18,
           "item": {
             "@type": "CreativeWork",
             "name": "Booki — Réservation d'hébergements",
@@ -345,7 +483,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 15,
+          "position": 19,
           "item": {
             "@type": "CreativeWork",
             "name": "Plateforme Web Drupal — Agence Digitale",
@@ -358,7 +496,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 16,
+          "position": 20,
           "item": {
             "@type": "CreativeWork",
             "name": "M.G.N CodeWave — Studio digital",
@@ -378,26 +516,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Êtes-vous disponible en ce moment ?",
+          "name": "Êtes-vous disponible pour un nouveau projet ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui, immédiatement. Je suis en freelance depuis novembre 2025 et j'accepte aussi bien les missions ponctuelles que les contrats CDD ou CDI."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Travaillez-vous à distance, hors du Gabon ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui. Je suis basé à Libreville et je travaille à distance pour des clients en Afrique comme à l'international. Mes missions chez Gabon Connect et l'agence de Rabat se sont déroulées en grande partie en distanciel coordonné."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quelles technologies utilisez-vous ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "React et Next.js côté web, Flutter pour le mobile iOS et Android, Node.js et Express côté serveur, Firebase Firestore, PostgreSQL, MySQL ou MongoDB selon le besoin. Le choix se fait au cadrage, en fonction de ce que vous pourrez maintenir après moi."
+            "text": "Oui. En parallèle de mon poste de Directeur Technique chez Sporting 241, je prends des missions ciblées en freelance et via M.G.N CodeWave : sites, PWA, applications mobiles et gestion de projet. Je travaille depuis Libreville, sur place ou à distance."
           }
         },
         {
@@ -405,7 +527,15 @@
           "name": "Combien de temps prend un projet ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un site vitrine tient en deux à trois semaines. Un MVP web ou mobile se situe généralement entre six et dix semaines selon le périmètre. Je ne donne de délai ferme qu'après le cadrage : avant, ce serait un chiffre inventé."
+            "text": "Un site vitrine peut être prêt en deux semaines. Un MVP web ou mobile se situe généralement entre six et dix semaines selon le périmètre. Je ne donne de délai ferme qu'après le cadrage : avant, ce serait un chiffre inventé."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles technologies utilisez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "React et Next.js pour le web, Flutter pour iOS et Android, Node.js et Express côté serveur, Firebase, PostgreSQL ou MongoDB selon le besoin. Je conçois pour les connexions variables (offline-first, pages légères) et j'intègre les paiements locaux comme le Mobile Money."
           }
         },
         {
@@ -413,23 +543,15 @@
           "name": "Comment suivez-vous l'avancement ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sprints de deux semaines avec démo en fin de sprint, compte rendu écrit remis sans que vous ayez à le demander, et suivi burn-down. Si un livrable dérive, vous le voyez au sprint suivant, pas à la livraison finale."
+            "text": "Sprints de deux semaines avec démo, compte rendu écrit remis sans relance et suivi burn-down. Si un livrable dérive, vous le voyez au sprint suivant, pas à la livraison finale. Un certificat de travail et une lettre de recommandation sont disponibles sur demande."
           }
         },
         {
           "@type": "Question",
-          "name": "Pouvez-vous reprendre un projet déjà commencé ?",
+          "name": "Sous combien de temps répondez-vous ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui. Je commence par un audit technique — état du code, dette, risques — puis je vous remets un plan de modernisation chiffré et priorisé. Vous décidez ensuite si vous voulez que je l'exécute."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Avez-vous des références vérifiables ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui. Un certificat de travail et une lettre de recommandation émis par Gabon Connect SARLU sont disponibles sur demande, ainsi que les coordonnées de mes référents."
+            "text": "Sous 24 heures ouvrées à toute demande envoyée par le formulaire ou par e-mail, et généralement plus vite sur WhatsApp. Ma première réponse vous propose un créneau d'appel pour cadrer votre besoin."
           }
         }
       ]
@@ -524,11 +646,9 @@
     <ul class="nav-links">
       <li><a href="#about" data-i18n="nav.about">À propos</a></li>
       <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
-      <li><a href="#method" data-i18n="nav.method">Méthode</a></li>
+      <li><a href="#cases" data-i18n="nav.cases">Études de cas</a></li>
       <li><a href="#services" data-i18n="nav.services">Services</a></li>
-      <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
-      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-      <li><a href="#mgn-agency" class="nav-cta" data-i18n="nav.agency">Mon Agence</a></li>
+      <li><a href="#contact" class="nav-cta" data-i18n="nav.start">Démarrer un projet</a></li>
     </ul>
     <div class="nav-controls">
       <button class="toggle-btn" type="button" id="langToggle" aria-label="Switch to English">EN</button>
@@ -540,13 +660,10 @@
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <a href="#about" onclick="toggleMenu()" data-i18n="nav.about">À propos</a>
-    <a href="#skills" onclick="toggleMenu()" data-i18n="nav.skills">Compétences</a>
     <a href="#projects" onclick="toggleMenu()" data-i18n="nav.projects">Projets</a>
-    <a href="#method" onclick="toggleMenu()" data-i18n="nav.method">Méthode</a>
+    <a href="#cases" onclick="toggleMenu()" data-i18n="nav.cases">Études de cas</a>
     <a href="#services" onclick="toggleMenu()" data-i18n="nav.services">Services</a>
-    <a href="#faq" onclick="toggleMenu()" data-i18n="nav.faq">FAQ</a>
-    <a href="#contact" onclick="toggleMenu()" data-i18n="nav.contact">Contact</a>
-    <a href="#mgn-agency" onclick="toggleMenu()" class="nav-cta" data-i18n="nav.agency">Mon Agence</a>
+    <a href="#contact" onclick="toggleMenu()" class="nav-cta" data-i18n="nav.start">Démarrer un projet</a>
   </div>
 </nav>
 
@@ -556,7 +673,7 @@
   <div class="container">
     <div class="hero-grid">
       <div class="hero-content">
-        <div class="hero-label" data-i18n="hero.label">Freelance — disponible immédiatement</div>
+        <div class="hero-label" data-i18n="hero.label">Directeur Technique · Sporting 241 — ouvert aux missions</div>
         <h1 class="hero-title">
           <span data-i18n="hero.title1">Ingénieur</span><br>
           <span class="highlight" data-i18n="hero.title2">Fullstack &amp; Mobile</span><br>
@@ -565,23 +682,28 @@
         <p class="hero-subtitle" data-i18n="hero.subtitle">
           Ingénieur Informatique &amp; Réseaux, je pilote des solutions digitales de l'analyse des besoins à la mise en production — web, mobile et PWA. Un profil hybride : je code, et je conduis le projet.
         </p>
-        <p class="hero-meta" data-i18n="hero.lastmission">Dernière mission : Chef de Projet IT &amp; Fullstack — Gabon Connect SARLU</p>
-        <p class="hero-meta" data-i18n="hero.avail">Missions ponctuelles, CDD ou CDI · Libreville, Gabon et à distance</p>
+        <p class="hero-meta" data-i18n="hero.lastmission">Poste actuel : Directeur Technique (CTO) — Sporting 241</p>
+        <p class="hero-meta" data-i18n="hero.avail">Missions freelance, CDD ou CDI · Libreville, Gabon et à distance</p>
         <div class="hero-ctas">
-          <a href="#contact" class="btn-primary" data-i18n="hero.cta1">Me contacter</a>
+          <a href="#contact" class="btn-primary btn-lg" data-i18n="hero.cta1">Démarrer un projet</a>
           <a href="#projects" class="btn-secondary" data-i18n="hero.cta2">Voir mes projets →</a>
-          <!-- Le CV n'est pas publie en ligne : il porte des donnees personnelles
-               (date de naissance, nationalite). Il est envoye sur demande. -->
-          <a href="mailto:mbouandagnanga18@gmail.com?subject=Demande%20de%20CV&amp;body=Bonjour%20Richard%2C%0A%0AJe%20souhaite%20recevoir%20votre%20CV.%0A%0ASoci%C3%A9t%C3%A9%20%3A%20%0APoste%20%2F%20mission%20%3A%20%0A" class="btn-secondary" data-i18n="hero.cta3">Demander mon CV</a>
         </div>
+        <p class="response-promise"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg><span data-i18n="promise.short">Réponse sous 24 h ouvrées, plus rapide sur WhatsApp.</span></p>
+        <!-- Le CV n'est pas publie en ligne : il porte des donnees personnelles
+             (date de naissance, nationalite). Il est envoye sur demande.
+             Lien texte et non bouton : un seul choix principal (loi de Hick). -->
+        <a href="mailto:mbouandagnanga18@gmail.com?subject=Demande%20de%20CV&amp;body=Bonjour%20Richard%2C%0A%0AJe%20souhaite%20recevoir%20votre%20CV.%0A%0ASoci%C3%A9t%C3%A9%20%3A%20%0APoste%20%2F%20mission%20%3A%20%0A" class="text-link hero-cv" data-i18n="hero.cta3">Demander mon CV</a>
       </div>
       <div class="hero-visual">
         <div class="photo-frame">
-          <img src="assets/images/richard.jpg" alt="Richard NGOUBADJAMBO" width="760" height="1140" fetchpriority="high" decoding="async" onerror="this.style.display='none'; this.parentNode.style.background='var(--surface)'; this.parentNode.innerHTML='<div class=\'img-fallback\'><svg class=\'icon-xl\' aria-hidden=\'true\'><use href=\'#i-user\'/></svg></div>'"/>
+          <picture>
+            <source type="image/webp" srcset="assets/images/richard-480.webp 480w, assets/images/richard-800.webp 800w" sizes="(max-width: 768px) 80vw, 420px"/>
+            <img src="assets/images/richard-800.jpg" srcset="assets/images/richard-480.jpg 480w, assets/images/richard-800.jpg 800w" sizes="(max-width: 768px) 80vw, 420px" alt="Portrait de Richard NGOUBADJAMBO en chemise bordeaux et lunettes, dans son bureau à Libreville" width="800" height="923" fetchpriority="high" decoding="async"/>
+          </picture>
         </div>
         <div class="float-card">
-          <strong data-i18n="hero.float.org">Gabon Connect SARLU</strong>
-          <span data-i18n="hero.float.role">Chef de Projet IT &amp; Fullstack</span>
+          <strong data-i18n="hero.float.org">Sporting 241</strong>
+          <span data-i18n="hero.float.role">Directeur Technique (CTO)</span>
         </div>
       </div>
     </div>
@@ -595,7 +717,7 @@
     <div class="stat-label" data-i18n="stats.exp">Ans dans le digital</div>
   </div>
   <div class="stat-item reveal">
-    <div class="stat-num">16</div>
+    <div class="stat-num">20</div>
     <div class="stat-label" data-i18n="stats.projects">Projets livrés</div>
   </div>
   <div class="stat-item reveal">
@@ -704,12 +826,24 @@
           </div>
           <div>
             <div class="tl-head">
-              <div class="tl-title" data-i18n="tl1.title">Chef de Projet IT &amp; Développeur Fullstack</div>
-              <span class="tl-badge" data-i18n="tl.badge">Récent</span>
+              <div class="tl-title" data-i18n="tl0.title">Directeur Technique (CTO)</div>
+              <span class="tl-badge" data-i18n="tl.badge">En poste</span>
             </div>
+            <div class="tl-org">Sporting 241 — Libreville, Gabon</div>
+            <div class="tl-date" data-i18n="tl0.date">Novembre 2026 – aujourd’hui</div>
+            <div class="tl-desc" data-i18n="tl0.desc">Direction technique d’une entreprise gabonaise de développement par le sport : stratégie technologique, encadrement de l’équipe technique et conception des solutions numériques. Site officiel, solution digitale événementielle et projets annoncés publiquement (boutique Baob Sport, Connect Club).</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div>
+            <div class="tl-title" data-i18n="tl1.title">Chef de Projets IT &amp; Développeur Web Fullstack</div>
             <div class="tl-org">Gabon Connect SARLU — Libreville, Gabon</div>
-            <div class="tl-date" data-i18n="tl1.date">Mai 2026 – Août 2026</div>
-            <div class="tl-desc" data-i18n="tl1.desc">Pilotage de bout en bout d'une application PWA pour un client majeur — analyse des besoins, spécifications, wireframes UX, sprints agiles et mise en production. Stack React / Node.js / PostgreSQL, Firebase Firestore temps réel et authentification JWT.</div>
+            <div class="tl-date" data-i18n="tl1.date">Mai 2026 – Août 2026 · CDD 4 mois</div>
+            <div class="tl-desc" data-i18n="tl1.desc">Pilotage de bout en bout d’une PWA pour un client majeur : spécifications, architecture React + Node.js + PostgreSQL, APIs REST et GraphQL, paiements locaux, déploiement Vercel/Railway. Sprints bihebdomadaires et missions Gabonova, AHPAM AssetView et Delta Manga Sécurité.</div>
           </div>
         </div>
         <div class="tl-item">
@@ -718,10 +852,10 @@
             <div class="tl-line"></div>
           </div>
           <div>
-            <div class="tl-title" data-i18n="tl2.title">Consultant Digital &amp; Entrepreneur Freelance</div>
-            <div class="tl-org">Services Web Indépendants — Libreville, Gabon</div>
-            <div class="tl-date" data-i18n="tl2.date">Novembre 2025 – aujourd'hui</div>
-            <div class="tl-desc" data-i18n="tl2.desc">Conception digitale complète — web, mobile et PWA — pour PME et startups gabonaises. Audits techniques, conseil en transformation digitale et gestion autonome du cycle projet.</div>
+            <div class="tl-title" data-i18n="tl2.title">Consultant Digital &amp; Responsable de projet</div>
+            <div class="tl-org">Services Web Indépendants — Estuaire, Gabon · hybride</div>
+            <div class="tl-date" data-i18n="tl2.date">Septembre 2025 – aujourd’hui</div>
+            <div class="tl-desc" data-i18n="tl2.desc">Conception digitale complète (web, mobile, PWA) pour PME et startups gabonaises, de la formalisation des besoins au support. Offre « site web prêt en 2 semaines », audits techniques, création de contenus et gestion des réseaux sociaux.</div>
           </div>
         </div>
         <div class="tl-item">
@@ -730,28 +864,56 @@
             <div class="tl-line"></div>
           </div>
           <div>
-            <div class="tl-title" data-i18n="tl3.title">Développeur Mobile &amp; Chef de Projet</div>
-            <div class="tl-org">LEBONWAZ — Libreville, Gabon</div>
-            <div class="tl-date" data-i18n="tl3.date">Janvier 2025 – Novembre 2025 · 10 mois</div>
-            <div class="tl-desc" data-i18n="tl3.desc">Conception et livraison d'une application mobile Flutter iOS &amp; Android. Clean Architecture / MVC avec Provider, Firebase, optimisation du temps de démarrage, des animations et de la consommation mémoire-batterie.</div>
+            <div class="tl-title" data-i18n="tl3.title">Développeur Fullstack &amp; Chef de Projet Mobile</div>
+            <div class="tl-org">LE BON WAZ — Libreville, Gabon · hybride</div>
+            <div class="tl-date" data-i18n="tl3.date">Mars 2025 – Novembre 2025 · CDD 9 mois</div>
+            <div class="tl-desc" data-i18n="tl3.desc">Application iOS &amp; Android en Flutter, de zéro à production, avec backend Node.js/Express et Firestore temps réel. Rédaction du cahier des charges, pilotage des sprints et animation des réseaux sociaux de LeBonWaz.</div>
           </div>
         </div>
         <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
           <div>
+            <div class="tl-title" data-i18n="tl4.title">Développeur web (stage)</div>
+            <div class="tl-org">IDC Group — Rabat, Maroc</div>
+            <div class="tl-date" data-i18n="tl4.date">Avril 2024 – Juillet 2024 · 4 mois</div>
+            <div class="tl-desc" data-i18n="tl4.desc">Développement et mise en ligne de sites web en agence, rédaction de contenus web, respect des délais et des consignes clients.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div>
+            <div class="tl-title" data-i18n="tl5.title">Commercial — centre d’appel</div>
+            <div class="tl-org">Casablanca, Maroc</div>
+            <div class="tl-date" data-i18n="tl5.date">Septembre 2023 – Novembre 2023 · 3 mois</div>
+            <div class="tl-desc" data-i18n="tl5.desc">Relation client et vente par téléphone : écoute, communication et orientation résultats.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-marker">
             <div class="tl-dot"></div>
           </div>
           <div>
-            <div class="tl-title" data-i18n="tl4.title">Développeur Frontend &amp; Web Designer</div>
-            <div class="tl-org">Agence Digitale — Rabat, Maroc</div>
-            <div class="tl-date" data-i18n="tl4.date">Mars 2024 – Juin 2024 · 3 mois</div>
-            <div class="tl-desc" data-i18n="tl4.desc">Interfaces web en approche component-driven adossée à un style guide partagé. Intégration d'APIs REST, plateformes Drupal, optimisation UX et performance sur iOS &amp; Android.</div>
+            <div class="tl-title" data-i18n="tl6.title">Développeur WordPress (stage)</div>
+            <div class="tl-org">IT Pour Tous — Maroc</div>
+            <div class="tl-date" data-i18n="tl6.date">Mars 2023 – Mai 2023 · 3 mois</div>
+            <div class="tl-desc" data-i18n="tl6.desc">Création de sites WordPress et rédaction web ; premier cycle de formation au développement full-stack.</div>
           </div>
         </div>
         <div class="about-edu">
           <div class="section-tag section-tag--tight" data-i18n="about.edu.tag">FORMATION</div>
-          <div class="tl-desc"><strong data-i18n="edu1.title">Certification Web Fullstack</strong><br>GOMYCODE Academy — 2024</div>
-          <div class="tl-desc"><strong data-i18n="edu2.title">Formation Web Fullstack</strong><br>IT Pour Tous, Rabat — 2023</div>
-          <div class="tl-desc"><strong data-i18n="edu3.title">Diplôme d'Ingénieur d'État — Informatique &amp; Réseaux</strong><br>EMSI, Rabat — 2018–2023</div>
+          <div class="tl-desc"><strong data-i18n="edu3.title">Master 2 Computer Engineering — Diplôme d’Ingénieur d’État</strong><br>EMSI, Maroc — 2018–2023</div>
+          <div class="tl-desc"><strong data-i18n="edu1.title">Certificat d’aptitude professionnelle — Software Developer Bootcamp</strong><br>GOMYCODE — 2024</div>
+          <div class="tl-desc"><strong data-i18n="edu2.title">Développeur FullStack &amp; Développement web (HTML5, CSS)</strong><br>IT Pour Tous — 2023</div>
+          <div class="section-tag section-tag--tight" data-i18n="about.cert.tag">CERTIFICATIONS &amp; LANGUES</div>
+          <div class="tl-desc"><strong>Certified Responsive Web Designer</strong><br>freeCodeCamp — mars 2024</div>
+          <div class="tl-desc"><strong>Software Developer Bootcamp — Certificate of Completion</strong><br>GOMYCODE — juillet 2024</div>
+          <div class="tl-desc" data-i18n="about.langs">Français natif · Anglais B1 (intermédiaire)</div>
         </div>
       </div>
     </div>
@@ -764,17 +926,20 @@
     <div class="photo-section-inner">
       <div class="photo-gallery reveal">
         <div class="photo-main">
-          <img class="photo-main-img" src="assets/images/richard.jpg" alt="Richard NGOUBADJAMBO" width="760" height="1140" loading="lazy" decoding="async" onerror="this.parentNode.style.display='flex';this.parentNode.style.alignItems='center';this.parentNode.style.justifyContent='center';this.parentNode.innerHTML='<div class=&quot;img-fallback&quot;><svg class=&quot;icon-xl&quot;><use href=&quot;#i-user&quot;/></svg></div>'"/>
+          <picture>
+            <source type="image/webp" srcset="assets/images/richard-480.webp 480w, assets/images/richard-800.webp 800w" sizes="(max-width: 768px) 90vw, 480px"/>
+            <img class="photo-main-img" src="assets/images/richard-800.jpg" alt="Richard NGOUBADJAMBO, ingénieur fullstack &amp; mobile, assis à son bureau" width="800" height="923" loading="lazy" decoding="async"/>
+          </picture>
           <div class="photo-overlay-badge">Richard NGOUBADJAMBO · <span>Libreville, Gabon</span></div>
         </div>
         <!-- Cette tuile repetait le portrait de la tuile principale, ce qui
              se lisait comme une erreur. Elle porte desormais un chiffre. -->
         <div class="photo-tile">
-          <div class="photo-tile-num">16</div>
+          <div class="photo-tile-num">20</div>
           <div class="photo-tile-label" data-i18n="photo.tile">Projets livrés</div>
         </div>
         <div class="photo-logo-box">
-          <img src="assets/images/mgn-logo.png" alt="MGN CodeWave Logo" width="256" height="256" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div class=&quot;logo-fallback logo-fallback--lg&quot;>MGN<span>CODEWAVE</span></div>'"/>
+          <img src="assets/images/mgn-logo.png" alt="Logo de M.G.N CodeWave, studio digital fondé par Richard NGOUBADJAMBO" width="256" height="256" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div class=&quot;logo-fallback logo-fallback--lg&quot;>MGN<span>CODEWAVE</span></div>'"/>
         </div>
       </div>
       <div class="photo-content reveal">
@@ -782,6 +947,7 @@
         <h2 class="section-title" data-i18n="photo.title">Ingénieur d'État.<br>Bâtisseur de produits.</h2>
         <p class="section-desc" data-i18n="photo.desc">Né au Gabon, formé au Maroc, je suis un ingénieur informatique passionné par la création de solutions digitales qui ont un impact réel. Mon approche combine rigueur technique, vision produit et sens du leadership.</p>
         <div class="identity-tags">
+          <span class="id-tag"><span class="dot"></span>CTO · Sporting 241</span>
           <span class="id-tag"><span class="dot"></span>Flutter Dev</span>
           <span class="id-tag"><span class="dot"></span>React / Next.js</span>
           <span class="id-tag"><span class="dot"></span>Chef de Projet IT</span>
@@ -790,7 +956,7 @@
           <span class="id-tag"><span class="dot"></span>Entrepreneur</span>
         </div>
         <div class="photo-ctas">
-          <a href="#contact" class="btn-primary" data-i18n="photo.cta1">Me contacter</a>
+          <a href="#contact" class="btn-primary btn-lg" data-i18n="photo.cta1">Démarrer un projet</a>
           <a href="#projects" class="btn-secondary" data-i18n="photo.cta2">Voir mes projets →</a>
         </div>
       </div>
@@ -920,7 +1086,7 @@
     <div class="section-header reveal">
       <div class="section-tag" data-i18n="proj.tag">PROJETS</div>
       <h2 class="section-title" data-i18n="proj.title">Ce que je construis.</h2>
-      <p class="section-desc" data-i18n="proj.desc">Des projets concrets livrés — applications mobiles, plateformes web, systèmes backend et solutions de marque.</p>
+      <p class="section-desc" data-i18n="proj.desc">Vingt projets réalisés : direction technique chez Sporting 241, missions client en production, applications mobiles Flutter, plateformes e-commerce et SaaS, sites éditoriaux et documentation technique.</p>
     </div>
     <div class="filter-tabs" id="filterTabs">
       <button type="button" class="filter-tab active" data-filter="all" data-i18n="filter.all">Tous</button>
@@ -930,7 +1096,67 @@
       <button type="button" class="filter-tab" data-filter="branding" data-i18n="filter.branding">Design &amp; branding</button>
     </div>
     <div class="projects-grid" id="projectsGrid">
-      <article class="project-card reveal" data-cat="client" onclick="openModal('p7')">
+      <article class="project-card reveal" data-cat="client" onclick="openModal('p20')">
+        <div class="project-thumb project-thumb--img"><img class="mask-reveal" src="assets/images/projects/sporting241-sm.webp" srcset="assets/images/projects/sporting241-sm.webp 600w, assets/images/projects/sporting241.webp 1200w" sizes="(max-width: 768px) 92vw, 380px" alt="Capture du site Sporting 241 sur ordinateur et sur mobile : « Le sport qui construit des hommes, des carrières et un continent »" width="600" height="375" loading="lazy" decoding="async"/></div>
+        <div class="project-body">
+          <div class="project-cat" data-i18n="cat.cto">Direction technique · Sporting 241</div><span class="project-badge" data-i18n="badge.new">Nouveau</span>
+          <h3 class="project-name" id="p20-name" data-i18n="p20.name">Sporting 241 — Site officiel</h3>
+          <p class="project-desc" data-i18n="p20.desc">Site vitrine d'une entreprise gabonaise de développement par le sport : huit pôles, clubs, événements, inscriptions WhatsApp en un geste et promesse de réponse sous 24 h.</p>
+          <div class="project-tags">
+            <span class="project-tag">Next.js</span>
+            <span class="project-tag">Mobile-first</span>
+            <span class="project-tag">SEO</span>
+            <span class="project-tag">WhatsApp</span>
+          </div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p20-name" onclick="event.stopPropagation();openModal('p20')">Voir les détails →</button></div>
+        </div>
+      </article>
+      <article class="project-card reveal" data-cat="client" onclick="openModal('p21')">
+        <div class="project-thumb project-thumb--img"><img class="mask-reveal" src="assets/images/projects/sporting241-events-sm.webp" srcset="assets/images/projects/sporting241-events-sm.webp 600w, assets/images/projects/sporting241-events.webp 1200w" sizes="(max-width: 768px) 92vw, 380px" alt="Illustration du tableau de bord de la solution événementielle Sporting 241 pour la Weekend Cup 2026" width="600" height="375" loading="lazy" decoding="async"/></div>
+        <div class="project-body">
+          <div class="project-cat" data-i18n="cat.cto">Direction technique · Sporting 241</div><span class="project-badge" data-i18n="badge.new">Nouveau</span>
+          <h3 class="project-name" id="p21-name" data-i18n="p21.name">Sporting 241 — Solution événementielle</h3>
+          <p class="project-desc" data-i18n="p21.desc">Solution digitale de gestion d'événements sportifs pensée pour la Weekend Cup 2026 : inscriptions des équipes, catégories et calendrier des rencontres.</p>
+          <div class="project-tags">
+            <span class="project-tag">Application web</span>
+            <span class="project-tag">Gestion d’événements</span>
+            <span class="project-tag">Inscriptions</span>
+            <span class="project-tag">Dashboard</span>
+          </div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p21-name" onclick="event.stopPropagation();openModal('p21')">Voir les détails →</button></div>
+        </div>
+      </article>
+      <article class="project-card reveal" data-cat="web" onclick="openModal('p22')">
+        <div class="project-thumb" aria-hidden="true"><svg class="icon-xl" aria-hidden="true"><use href="#i-shield"/></svg></div>
+        <div class="project-body">
+          <div class="project-cat" data-i18n="cat.health">Santé · PWA</div><span class="project-badge" data-i18n="badge.wip">En cours</span>
+          <h3 class="project-name" id="p22-name" data-i18n="p22.name">Cabinet dentaire — PWA de gestion</h3>
+          <p class="project-desc" data-i18n="p22.desc">Progressive Web App de gestion de cabinet dentaire, conçue en équipe avec Claude Code : je pilote le projet, du cadrage aux livrables.</p>
+          <div class="project-tags">
+            <span class="project-tag">PWA</span>
+            <span class="project-tag">React</span>
+            <span class="project-tag">Gestion de projet</span>
+            <span class="project-tag">Claude Code</span>
+          </div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p22-name" onclick="event.stopPropagation();openModal('p22')">Voir les détails →</button></div>
+        </div>
+      </article>
+      <article class="project-card reveal" data-cat="branding" onclick="openModal('p23')">
+        <div class="project-thumb" aria-hidden="true"><svg class="icon-xl" aria-hidden="true"><use href="#i-book"/></svg></div>
+        <div class="project-body">
+          <div class="project-cat" data-i18n="cat.health">Santé · PWA</div>
+          <h3 class="project-name" id="p23-name" data-i18n="p23.name">Carnet de Santé — Design web</h3>
+          <p class="project-desc" data-i18n="p23.desc">Application web interactive de carnet de santé pour adultes : design des parcours, interfaces et gestion de projet web.</p>
+          <div class="project-tags">
+            <span class="project-tag">Design web</span>
+            <span class="project-tag">UX</span>
+            <span class="project-tag">Figma</span>
+            <span class="project-tag">Gestion de projet</span>
+          </div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p23-name" onclick="event.stopPropagation();openModal('p23')">Voir les détails →</button></div>
+        </div>
+      </article>
+            <article class="project-card reveal" data-cat="client" onclick="openModal('p7')">
         <div class="project-thumb" aria-hidden="true"><svg class="icon-xl" aria-hidden="true"><use href="#i-building"/></svg></div>
         <div class="project-body">
           <div class="project-cat" data-i18n="cat.client">Mission client · Gabon Connect</div>
@@ -1172,6 +1398,47 @@
   </div>
 </section>
 
+<!-- ETUDES DE CAS -->
+<section id="cases">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag" data-i18n="cases.tag">ÉTUDES DE CAS</div>
+      <h2 class="section-title" data-i18n="cases.title">Le problème, la méthode,<br>le résultat.</h2>
+      <p class="section-desc" data-i18n="cases.desc">Trois missions racontées de bout en bout. Uniquement des faits vérifiables, aucun chiffre inventé.</p>
+    </div>
+    <div class="cases-track" data-elastic>
+      <article class="case-card reveal">
+        <div class="case-media"><img class="mask-reveal" src="assets/images/projects/sporting241-sm.webp" alt="Le site Sporting 241 affiché sur ordinateur et sur mobile" width="600" height="375" loading="lazy" decoding="async"/></div>
+        <div class="case-body">
+          <div class="case-kicker">Sporting 241 · CTO</div>
+          <h3 class="case-title" data-i18n="case1.title">Donner une vitrine et des outils à un projet sportif naissant</h3>
+          <p class="case-text" data-i18n="case1.text">Une jeune entreprise de développement par le sport devait recruter des familles et des équipes sans outils digitaux. Site mobile-first avec inscriptions WhatsApp, puis solution événementielle pour la Weekend Cup 2026.</p>
+          <a class="text-link" href="etudes-de-cas#sporting241" data-i18n="cases.read">Lire l’étude de cas →</a>
+        </div>
+      </article>
+      <article class="case-card reveal">
+        <div class="case-media case-media--icon" aria-hidden="true"><svg class="icon-xl"><use href="#i-building"/></svg></div>
+        <div class="case-body">
+          <div class="case-kicker">Gabonova · Gabon Connect</div>
+          <h3 class="case-title" data-i18n="case2.title">Sécuriser le lancement d’une plateforme immobilière</h3>
+          <p class="case-text" data-i18n="case2.text">Avant la mise en ligne, un plan de test de plus de 60 cas (inscription, recherche, paiements Mobile Money, sécurité), des rapports itératifs et une stratégie de lancement.</p>
+          <a class="text-link" href="etudes-de-cas#gabonova" data-i18n="cases.read">Lire l’étude de cas →</a>
+        </div>
+      </article>
+      <article class="case-card reveal">
+        <div class="case-media case-media--icon" aria-hidden="true"><svg class="icon-xl"><use href="#i-shield"/></svg></div>
+        <div class="case-body">
+          <div class="case-kicker">Delta Manga Sécurité · Gabon Connect</div>
+          <h3 class="case-title" data-i18n="case3.title">Transformer un besoin flou en cahier des charges</h3>
+          <p class="case-text" data-i18n="case3.text">Benchmark argumenté de 5 solutions de gardiennage, puis cahier des charges « DMS 360° » exploitable par l’équipe technique, et site vitrine de l’entreprise.</p>
+          <a class="text-link" href="etudes-de-cas#delta-manga" data-i18n="cases.read">Lire l’étude de cas →</a>
+        </div>
+      </article>
+    </div>
+    <div class="cases-more reveal"><a href="etudes-de-cas" class="btn-secondary" data-i18n="cases.all">Toutes les études de cas →</a></div>
+  </div>
+</section>
+
 <!-- SERVICES -->
 <section id="services">
   <div class="container">
@@ -1380,6 +1647,14 @@
       <blockquote class="testi-quote" data-i18n="testi.quote">Rigueur du reporting, capacité à formaliser un besoin client encore flou en un cahier des charges exploitable, et esprit de proposition constant.</blockquote>
       <figcaption class="testi-source" data-i18n="testi.source">Extrait d'une lettre de recommandation — direction, Gabon Connect SARLU</figcaption>
     </figure>
+    <!-- AVIS CLIENTS : n'ajouter que de vrais avis, avec l'accord ecrit du
+         client (nom, fonction, entreprise). Dupliquer ce modele, remplir,
+         puis retirer l'attribut hidden. Ne jamais inventer d'avis.
+    <figure class="testi-card testi-card--sm reveal">
+      <blockquote class="testi-quote">Texte exact de l'avis.</blockquote>
+      <figcaption class="testi-source">Prénom Nom — Fonction, Entreprise</figcaption>
+    </figure>
+    -->
   </div>
 </section>
 
@@ -1392,32 +1667,24 @@
     </div>
     <div class="faq-list">
       <details class="faq-item reveal">
-        <summary class="faq-q" data-i18n="q1.q">Êtes-vous disponible en ce moment ?</summary>
-        <div class="faq-a" data-i18n="q1.a">Oui, immédiatement. Je suis en freelance depuis novembre 2025 et j'accepte aussi bien les missions ponctuelles que les contrats CDD ou CDI.</div>
+        <summary class="faq-q" data-i18n="q1.q">Êtes-vous disponible pour un nouveau projet ?</summary>
+        <div class="faq-a" data-i18n="q1.a">Oui. En parallèle de mon poste de Directeur Technique chez Sporting 241, je prends des missions ciblées en freelance et via M.G.N CodeWave : sites, PWA, applications mobiles et gestion de projet. Je travaille depuis Libreville, sur place ou à distance.</div>
       </details>
       <details class="faq-item reveal">
-        <summary class="faq-q" data-i18n="q2.q">Travaillez-vous à distance, hors du Gabon ?</summary>
-        <div class="faq-a" data-i18n="q2.a">Oui. Je suis basé à Libreville et je travaille à distance pour des clients en Afrique comme à l'international. Mes missions chez Gabon Connect et l'agence de Rabat se sont déroulées en grande partie en distanciel coordonné.</div>
+        <summary class="faq-q" data-i18n="q2.q">Combien de temps prend un projet ?</summary>
+        <div class="faq-a" data-i18n="q2.a">Un site vitrine peut être prêt en deux semaines. Un MVP web ou mobile se situe généralement entre six et dix semaines selon le périmètre. Je ne donne de délai ferme qu'après le cadrage : avant, ce serait un chiffre inventé.</div>
       </details>
       <details class="faq-item reveal">
         <summary class="faq-q" data-i18n="q3.q">Quelles technologies utilisez-vous ?</summary>
-        <div class="faq-a" data-i18n="q3.a">React et Next.js côté web, Flutter pour le mobile iOS et Android, Node.js et Express côté serveur, Firebase Firestore, PostgreSQL, MySQL ou MongoDB selon le besoin. Le choix se fait au cadrage, en fonction de ce que vous pourrez maintenir après moi.</div>
+        <div class="faq-a" data-i18n="q3.a">React et Next.js pour le web, Flutter pour iOS et Android, Node.js et Express côté serveur, Firebase, PostgreSQL ou MongoDB selon le besoin. Je conçois pour les connexions variables (offline-first, pages légères) et j'intègre les paiements locaux comme le Mobile Money.</div>
       </details>
       <details class="faq-item reveal">
-        <summary class="faq-q" data-i18n="q4.q">Combien de temps prend un projet ?</summary>
-        <div class="faq-a" data-i18n="q4.a">Un site vitrine tient en deux à trois semaines. Un MVP web ou mobile se situe généralement entre six et dix semaines selon le périmètre. Je ne donne de délai ferme qu'après le cadrage : avant, ce serait un chiffre inventé.</div>
+        <summary class="faq-q" data-i18n="q4.q">Comment suivez-vous l'avancement ?</summary>
+        <div class="faq-a" data-i18n="q4.a">Sprints de deux semaines avec démo, compte rendu écrit remis sans relance et suivi burn-down. Si un livrable dérive, vous le voyez au sprint suivant, pas à la livraison finale. Un certificat de travail et une lettre de recommandation sont disponibles sur demande.</div>
       </details>
       <details class="faq-item reveal">
-        <summary class="faq-q" data-i18n="q5.q">Comment suivez-vous l'avancement ?</summary>
-        <div class="faq-a" data-i18n="q5.a">Sprints de deux semaines avec démo en fin de sprint, compte rendu écrit remis sans que vous ayez à le demander, et suivi burn-down. Si un livrable dérive, vous le voyez au sprint suivant, pas à la livraison finale.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary class="faq-q" data-i18n="q6.q">Pouvez-vous reprendre un projet déjà commencé ?</summary>
-        <div class="faq-a" data-i18n="q6.a">Oui. Je commence par un audit technique — état du code, dette, risques — puis je vous remets un plan de modernisation chiffré et priorisé. Vous décidez ensuite si vous voulez que je l'exécute.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary class="faq-q" data-i18n="q7.q">Avez-vous des références vérifiables ?</summary>
-        <div class="faq-a" data-i18n="q7.a">Oui. Un certificat de travail et une lettre de recommandation émis par Gabon Connect SARLU sont disponibles sur demande, ainsi que les coordonnées de mes référents.</div>
+        <summary class="faq-q" data-i18n="q5.q">Sous combien de temps répondez-vous ?</summary>
+        <div class="faq-a" data-i18n="q5.a">Sous 24 heures ouvrées à toute demande envoyée par le formulaire ou par e-mail, et généralement plus vite sur WhatsApp. Ma première réponse vous propose un créneau d'appel pour cadrer votre besoin.</div>
       </details>
     </div>
   </div>
@@ -1431,6 +1698,7 @@
     </div>
     <div class="contact-grid">
       <div class="contact-info">
+        <p class="response-promise response-promise--lg"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg><span data-i18n="promise.long">Réponse garantie sous 24 h ouvrées.</span></p>
         <p class="section-desc" data-i18n="cont.desc">Vous avez un projet web, mobile ou une mission de chef de projet ? Je suis disponible pour des collaborations en Afrique et à l'international.</p>
         <div class="contact-links">
           <a href="mailto:mbouandagnanga18@gmail.com" class="contact-link">
@@ -1503,7 +1771,8 @@
             <label for="fMessage" data-i18n="form.msg">Message</label>
             <textarea id="fMessage" name="message" placeholder="Décrivez votre projet..." required></textarea>
           </div>
-          <button type="submit" class="btn-primary btn-block" data-i18n="form.send">Ouvrir mon client mail</button>
+          <button type="submit" class="btn-primary btn-block btn-lg" data-i18n="form.send">Ouvrir mon client mail</button>
+          <p class="form-hint"><span data-i18n="form.privacy">Vos données servent uniquement à vous répondre.</span> <a href="confidentialite" class="text-link" data-i18n="form.privacy.link">Politique de confidentialité</a></p>
           <p class="form-hint" data-i18n="form.hint">Le message est préparé dans votre logiciel de messagerie — rien n'est envoyé à votre insu.</p>
           <p class="form-status" id="formStatus" role="status" hidden data-i18n="form.status">Votre client mail devrait s'ouvrir avec le message prérempli. S'il ne s'ouvre pas, écrivez directement à mbouandagnanga18@gmail.com ou passez par WhatsApp.</p>
           <a class="form-fallback" id="formWhatsapp" href="https://wa.me/24174676741" target="_blank" rel="noopener" data-i18n="form.wa">Envoyer plutôt par WhatsApp ↗</a>
@@ -1517,14 +1786,14 @@
 
 <!-- PORTFOLIO DETAIL MODAL -->
 <div class="modal-overlay" id="modalOverlay" onclick="closeModalOnOverlay(event)">
-  <div class="modal-box" id="modalBox">
+  <div class="modal-box" id="modalBox" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-header">
       <div>
         <div class="modal-thumb" id="modalThumb"><svg class="icon-lg" aria-hidden="true"><use href="#i-smartphone"/></svg></div>
         <div class="modal-cat" id="modalCat">Application Mobile</div>
         <div class="modal-title" id="modalTitle">Projet</div>
       </div>
-      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Fermer">✕</button>
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Fermer la fenêtre">✕</button>
     </div>
     <div class="modal-body">
       <div class="modal-section-label" id="lblDesc">Description</div>
@@ -1535,7 +1804,7 @@
       <ul class="modal-highlights" id="modalHighlights"></ul>
     </div>
     <div class="modal-footer">
-      <a href="https://wa.me/24174676741?text=Bonjour,%20je%20souhaite%20discuter%20de%20mon%20projet." class="btn-primary" onclick="closeModal()" id="modalCta">Discuter de ce projet</a>
+      <a href="https://wa.me/24174676741?text=Bonjour,%20je%20souhaite%20discuter%20de%20mon%20projet." class="btn-primary btn-lg" onclick="closeModal()" id="modalCta">Discuter de ce projet</a>
       <a href="https://codewave-psi.vercel.app/" target="_blank" rel="noopener" class="btn-secondary" id="modalLink">Voir le projet en ligne →</a>
       <a href="https://github.com/NGOUBADJAMBO-Richard" target="_blank" rel="noopener" class="btn-secondary" id="modalRepo">Code source GitHub</a>
     </div>
@@ -1545,14 +1814,25 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
-    <div class="footer-copy">© 2026 Richard NGOUBADJAMBO · <span data-i18n="footer.rights">Tous droits réservés</span> · M.G.N CodeWave</div>
+    <div class="footer-copy">© 2026 Richard NGOUBADJAMBO · <span data-i18n="footer.rights">Tous droits réservés</span> · M.G.N CodeWave · Libreville, Gabon</div>
     <div class="footer-links">
-      <a href="#hero" data-i18n="footer.top">Haut de page</a>
+      <a href="etudes-de-cas" data-i18n="nav.cases">Études de cas</a>
+      <a href="#method" data-i18n="nav.method">Méthode</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#mgn-agency" data-i18n="nav.agency">Mon Agence</a>
+      <a href="confidentialite" data-i18n="footer.privacy">Confidentialité</a>
       <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/NGOUBADJAMBO-Richard" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </footer>
+
+<!-- CTA COLLANT MOBILE — bouton principal large, au pouce (loi de Fitts) -->
+<aside class="mobile-cta" aria-label="Contact rapide">
+  <a href="#contact" class="btn-primary mobile-cta-main" data-i18n="nav.start">Démarrer un projet</a>
+  <a href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." class="mobile-cta-icon" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+  <a href="tel:+24166198918" class="mobile-cta-icon" aria-label="Appeler"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+</aside>
 
 <!-- BOUTON WHATSAPP FLOTTANT -->
 <a class="wa-fab" href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener" data-i18n-label="wa.fab" aria-label="Me contacter sur WhatsApp">
@@ -1563,8 +1843,10 @@
 <!-- SCROLL TOP -->
 <button type="button" class="scroll-top" id="scrollTop" aria-label="Remonter en haut de page" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
-<script src="js/env.js"></script>
-<script src="js/main.js"></script>
+<script src="js/env.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/ux.js" defer></script>
+<script src="js/analytics.js" defer></script>
 </body>
 </html>
 

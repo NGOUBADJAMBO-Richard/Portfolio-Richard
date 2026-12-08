@@ -41,11 +41,11 @@ const person = {
   "@type": "Person",
   "@id": `${SITE}/#person`,
   name: "Richard NGOUBADJAMBO",
-  jobTitle: "Ingénieur Fullstack & Mobile — Chef de Projet IT",
+  jobTitle: "Directeur Technique (CTO) — Ingénieur Fullstack & Mobile",
   description:
     "Ingénieur Informatique & Réseaux. Pilotage de solutions digitales de l'analyse des besoins à la mise en production : web, mobile et PWA.",
   url: SITE,
-  image: `${SITE}/assets/images/Richard.png`,
+  image: `${SITE}/assets/images/richard-800.jpg`,
   email: `mailto:${meta.contact?.email || "mbouandagnanga18@gmail.com"}`,
   // Volontairement limite a la ville : ni adresse precise, ni date de naissance.
   address: {
@@ -80,11 +80,14 @@ const person = {
     "Gestion de projet agile",
     "Scrum",
   ],
-  worksFor: {
-    "@type": "Organization",
-    name: "M.G.N CodeWave",
-    url: "https://codewave-psi.vercel.app/",
-  },
+  worksFor: [
+    {
+      "@type": "SportsOrganization",
+      name: "Sporting 241",
+      url: "https://sporting241.vercel.app/",
+    },
+    { "@id": `${SITE}/#business` },
+  ],
   sameAs: [
     "https://github.com/NGOUBADJAMBO-Richard",
     "https://www.linkedin.com/in/richard-ngoubadjambo-239244325/",
@@ -111,10 +114,58 @@ const projects = {
   })),
 };
 
+// Schema "business local" : M.G.N CodeWave, studio de Richard a Libreville.
+// Volontairement sans adresse de rue (activite a domicile / a distance) :
+// la ville, la zone desservie et les moyens de contact suffisent.
+const business = {
+  "@type": ["ProfessionalService", "LocalBusiness"],
+  "@id": `${SITE}/#business`,
+  name: "M.G.N CodeWave — Solutions Digitales",
+  description:
+    "Studio digital à Libreville : sites web, PWA, applications mobiles Flutter et gestion de projet IT pour PME et startups du Gabon et d'Afrique francophone.",
+  url: SITE,
+  image: `${SITE}/assets/images/og-cover.jpg`,
+  logo: `${SITE}/assets/images/mgn-logo.png`,
+  telephone: "+241 66 19 89 18",
+  email: "mbouandagnanga18@gmail.com",
+  founder: { "@id": `${SITE}/#person` },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Libreville",
+    addressRegion: "Estuaire",
+    addressCountry: "GA",
+  },
+  geo: { "@type": "GeoCoordinates", latitude: 0.4162, longitude: 9.4673 },
+  areaServed: [
+    { "@type": "City", name: "Libreville" },
+    { "@type": "Country", name: "Gabon" },
+    { "@type": "Place", name: "Afrique francophone" },
+  ],
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:00",
+      closes: "18:00",
+    },
+  ],
+  priceRange: "80 000 – 300 000+ FCFA",
+  currenciesAccepted: "XAF",
+  knowsLanguage: ["fr", "en"],
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "customer service",
+    telephone: "+241 74 67 67 41",
+    availableLanguage: ["French", "English"],
+  },
+  sameAs: ["https://codewave-psi.vercel.app/"],
+};
+
 const graph = {
   "@context": "https://schema.org",
   "@graph": [
     person,
+    business,
     {
       "@type": "ProfilePage",
       "@id": `${SITE}/#page`,

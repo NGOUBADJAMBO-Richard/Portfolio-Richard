@@ -1,8 +1,8 @@
 /**
  * Serveur de developpement du portfolio.
  *
- * Sert les fichiers statiques et renvoie index.html pour toute autre route,
- * afin que les liens d'ancrage fonctionnent en rechargement direct.
+ * Sert les fichiers statiques (URL sans .html acceptees) et renvoie la page
+ * 404 personnalisee pour toute route inconnue.
  *
  * Le proxy GitHub a ete retire avec la section "Dashboard GitHub" : plus
  * aucune cle d'API n'est necessaire pour lancer le site.
@@ -13,10 +13,12 @@ const express = require("express");
 const app = express();
 const DEFAULT_PORT = Number(process.env.PORT) || 3000;
 
-app.use(express.static(__dirname));
+// extensions : /etudes-de-cas sert etudes-de-cas.html, comme cleanUrls sur Vercel.
+app.use(express.static(__dirname, { extensions: ["html"] }));
 
-app.get("*", (req, res) => {
-  res.sendFile(path.join(__dirname, "index.html"));
+// Toute autre route : vraie page 404 (statut 404), comme en production.
+app.use((req, res) => {
+  res.status(404).sendFile(path.join(__dirname, "404.html"));
 });
 
 /**

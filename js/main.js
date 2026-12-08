@@ -28,22 +28,14 @@
 const i18n = {
   fr: {
     "nav.about": "À propos",
-    "nav.skills": "Compétences",
     "nav.projects": "Projets",
     "nav.services": "Services",
-    "nav.contact": "Contact",
-    "hero.label": "Freelance — disponible immédiatement",
     "hero.title1": "Ingénieur",
     "hero.title2": "Fullstack & Mobile",
     "hero.title3": "Fondateur MGN CodeWave",
     "hero.subtitle": "Ingénieur Informatique & Réseaux, je pilote des solutions digitales de l'analyse des besoins à la mise en production — web, mobile et PWA. Un profil hybride : je code, et je conduis le projet.",
-    "hero.cta1": "Me contacter",
     "hero.cta2": "Voir mes projets →",
     "hero.cta3": "Demander mon CV",
-    "hero.lastmission": "Dernière mission : Chef de Projet IT & Fullstack — Gabon Connect SARLU",
-    "hero.avail": "Missions ponctuelles, CDD ou CDI · Libreville, Gabon et à distance",
-    "hero.float.org": "Gabon Connect SARLU",
-    "hero.float.role": "Chef de Projet IT & Fullstack",
     "stats.exp": "Ans dans le digital",
     "stats.projects": "Projets livrés",
     "stats.stack": "Domaines maîtrisés",
@@ -67,26 +59,6 @@ const i18n = {
     "val.africa.desc": "Solutions adaptées aux marchés émergents",
     "about.exp.tag": "PARCOURS",
     "about.edu.tag": "FORMATION",
-    "edu1.title": "Certification Web Fullstack",
-    "edu2.title": "Formation Web Fullstack",
-    "edu3.title": "Diplôme d'Ingénieur d'État — Informatique & Réseaux",
-    "tl1.title": "Chef de Projet IT & Développeur Fullstack",
-    "tl1.date": "Mai 2026 – Août 2026",
-    "tl1.desc":
-      "Pilotage de bout en bout d'une application PWA pour un client majeur — analyse des besoins, spécifications, wireframes UX, sprints agiles et mise en production. Stack React / Node.js / PostgreSQL, Firebase Firestore temps réel et authentification JWT.",
-    "tl.badge": "Récent",
-    "tl2.title": "Consultant Digital & Entrepreneur Freelance",
-    "tl2.date": "Novembre 2025 – aujourd'hui",
-    "tl2.desc":
-      "Conception digitale complète — web, mobile et PWA — pour PME et startups gabonaises. Audits techniques, conseil en transformation digitale et gestion autonome du cycle projet.",
-    "tl3.title": "Développeur Mobile & Chef de Projet",
-    "tl3.date": "Janvier 2025 – Novembre 2025 · 10 mois",
-    "tl3.desc":
-      "Conception et livraison d'une application mobile Flutter iOS & Android. Clean Architecture / MVC avec Provider, Firebase, optimisation du temps de démarrage, des animations et de la consommation mémoire-batterie.",
-    "tl4.title": "Développeur Frontend & Web Designer",
-    "tl4.date": "Mars 2024 – Juin 2024 · 3 mois",
-    "tl4.desc":
-      "Interfaces web en approche component-driven adossée à un style guide partagé. Intégration d'APIs REST, plateformes Drupal, optimisation UX et performance sur iOS & Android.",
     "skills.tag": "COMPÉTENCES TECHNIQUES",
     "skills.title": "Stack complet.\nDu mobile au cloud.",
     "skills.desc":
@@ -99,7 +71,7 @@ const i18n = {
     "sk.lang": "Langues & Soft Skills",
     "proj.tag": "PROJETS",
     "proj.title": "Ce que je construis.",
-    "proj.desc": "Seize projets livrés : missions client en production, applications mobiles Flutter, plateformes e-commerce et SaaS, sites éditoriaux et documentation technique.",
+    "proj.desc": "Vingt projets réalisés : direction technique chez Sporting 241, missions client en production, applications mobiles Flutter, plateformes e-commerce et SaaS, sites éditoriaux et documentation technique.",
     "filter.all": "Tous",
     "filter.mobile": "Mobile",
     "filter.web": "Web & plateformes",
@@ -226,20 +198,6 @@ const i18n = {
     "m4.out": "Livrable : rapport de recette et documentation d'exploitation",
     "faq.tag": "QUESTIONS FRÉQUENTES",
     "faq.title": "Ce qu'on me demande\navant de signer.",
-    "q1.q": "Êtes-vous disponible en ce moment ?",
-    "q1.a": "Oui, immédiatement. Je suis en freelance depuis novembre 2025 et j'accepte aussi bien les missions ponctuelles que les contrats CDD ou CDI.",
-    "q2.q": "Travaillez-vous à distance, hors du Gabon ?",
-    "q2.a": "Oui. Je suis basé à Libreville et je travaille à distance pour des clients en Afrique comme à l'international. Mes missions chez Gabon Connect et l'agence de Rabat se sont déroulées en grande partie en distanciel coordonné.",
-    "q3.q": "Quelles technologies utilisez-vous ?",
-    "q3.a": "React et Next.js côté web, Flutter pour le mobile iOS et Android, Node.js et Express côté serveur, Firebase Firestore, PostgreSQL, MySQL ou MongoDB selon le besoin. Le choix se fait au cadrage, en fonction de ce que vous pourrez maintenir après moi.",
-    "q4.q": "Combien de temps prend un projet ?",
-    "q4.a": "Un site vitrine tient en deux à trois semaines. Un MVP web ou mobile se situe généralement entre six et dix semaines selon le périmètre. Je ne donne de délai ferme qu'après le cadrage : avant, ce serait un chiffre inventé.",
-    "q5.q": "Comment suivez-vous l'avancement ?",
-    "q5.a": "Sprints de deux semaines avec démo en fin de sprint, compte rendu écrit remis sans que vous ayez à le demander, et suivi burn-down. Si un livrable dérive, vous le voyez au sprint suivant, pas à la livraison finale.",
-    "q6.q": "Pouvez-vous reprendre un projet déjà commencé ?",
-    "q6.a": "Oui. Je commence par un audit technique — état du code, dette, risques — puis je vous remets un plan de modernisation chiffré et priorisé. Vous décidez ensuite si vous voulez que je l'exécute.",
-    "q7.q": "Avez-vous des références vérifiables ?",
-    "q7.a": "Oui. Un certificat de travail et une lettre de recommandation émis par Gabon Connect SARLU sont disponibles sur demande, ainsi que les coordonnées de mes référents.",
     "cont.tag": "CONTACT",
     "cont.title": "Parlons de votre\nprochain projet.",
     "cont.desc":
@@ -261,13 +219,11 @@ const i18n = {
     "form.opt4": "Backend Node.js",
     "form.opt5": "Autre demande",
     "footer.rights": "Tous droits réservés",
-    "footer.top": "Haut de page",
     "photo.tag": "QUI SUIS-JE",
     "photo.tile": "Projets livrés",
     "photo.title": "Ingénieur d'État.\nBâtisseur de produits.",
     "photo.desc":
       "Né au Gabon, formé au Maroc, je suis un ingénieur informatique passionné par la création de solutions digitales qui ont un impact réel. Mon approche combine rigueur technique, vision produit et sens du leadership.",
-    "photo.cta1": "Me contacter",
     "photo.cta2": "Voir mes projets →",
     "nav.agency": "Mon Agence",
     "agency.tag": "MON AGENCE",
@@ -293,25 +249,91 @@ const i18n = {
     "nav.faq": "FAQ",
     "a11y.skip": "Aller au contenu principal",
     "detail.btn": "Voir les détails →",
+    "nav.cases": "Études de cas",
+    "nav.start": "Démarrer un projet",
+    "hero.label": "Directeur Technique · Sporting 241 — ouvert aux missions",
+    "hero.cta1": "Démarrer un projet",
+    "hero.lastmission": "Poste actuel : Directeur Technique (CTO) — Sporting 241",
+    "hero.avail": "Missions freelance, CDD ou CDI · Libreville, Gabon et à distance",
+    "hero.float.org": "Sporting 241",
+    "hero.float.role": "Directeur Technique (CTO)",
+    "promise.short": "Réponse sous 24 h ouvrées, plus rapide sur WhatsApp.",
+    "promise.long": "Réponse garantie sous 24 h ouvrées.",
+    "photo.cta1": "Démarrer un projet",
+    "tl.badge": "En poste",
+    "tl0.title": "Directeur Technique (CTO)",
+    "tl0.date": "Novembre 2026 – aujourd’hui",
+    "tl0.desc": "Direction technique d’une entreprise gabonaise de développement par le sport : stratégie technologique, encadrement de l’équipe technique et conception des solutions numériques. Site officiel, solution digitale événementielle et projets annoncés publiquement (boutique Baob Sport, Connect Club).",
+    "tl1.title": "Chef de Projets IT & Développeur Web Fullstack",
+    "tl1.date": "Mai 2026 – Août 2026 · CDD 4 mois",
+    "tl1.desc": "Pilotage de bout en bout d’une PWA pour un client majeur : spécifications, architecture React + Node.js + PostgreSQL, APIs REST et GraphQL, paiements locaux, déploiement Vercel/Railway. Sprints bihebdomadaires et missions Gabonova, AHPAM AssetView et Delta Manga Sécurité.",
+    "tl2.title": "Consultant Digital & Responsable de projet",
+    "tl2.date": "Septembre 2025 – aujourd’hui",
+    "tl2.desc": "Conception digitale complète (web, mobile, PWA) pour PME et startups gabonaises, de la formalisation des besoins au support. Offre « site web prêt en 2 semaines », audits techniques, création de contenus et gestion des réseaux sociaux.",
+    "tl3.title": "Développeur Fullstack & Chef de Projet Mobile",
+    "tl3.date": "Mars 2025 – Novembre 2025 · CDD 9 mois",
+    "tl3.desc": "Application iOS & Android en Flutter, de zéro à production, avec backend Node.js/Express et Firestore temps réel. Rédaction du cahier des charges, pilotage des sprints et animation des réseaux sociaux de LeBonWaz.",
+    "tl4.title": "Développeur web (stage)",
+    "tl4.date": "Avril 2024 – Juillet 2024 · 4 mois",
+    "tl4.desc": "Développement et mise en ligne de sites web en agence, rédaction de contenus web, respect des délais et des consignes clients.",
+    "tl5.title": "Commercial — centre d’appel",
+    "tl5.date": "Septembre 2023 – Novembre 2023 · 3 mois",
+    "tl5.desc": "Relation client et vente par téléphone : écoute, communication et orientation résultats.",
+    "tl6.title": "Développeur WordPress (stage)",
+    "tl6.date": "Mars 2023 – Mai 2023 · 3 mois",
+    "tl6.desc": "Création de sites WordPress et rédaction web ; premier cycle de formation au développement full-stack.",
+    "edu1.title": "Certificat d’aptitude professionnelle — Software Developer Bootcamp",
+    "edu2.title": "Développeur FullStack & Développement web (HTML5, CSS)",
+    "edu3.title": "Master 2 Computer Engineering — Diplôme d’Ingénieur d’État",
+    "about.cert.tag": "CERTIFICATIONS & LANGUES",
+    "about.langs": "Français natif · Anglais B1 (intermédiaire)",
+    "cat.cto": "Direction technique · Sporting 241",
+    "cat.health": "Santé · PWA",
+    "badge.new": "Nouveau",
+    "badge.wip": "En cours",
+    "p20.name": "Sporting 241 — Site officiel",
+    "p20.desc": "Site vitrine d'une entreprise gabonaise de développement par le sport : huit pôles, clubs, événements, inscriptions WhatsApp en un geste et promesse de réponse sous 24 h.",
+    "p21.name": "Sporting 241 — Solution événementielle",
+    "p21.desc": "Solution digitale de gestion d'événements sportifs pensée pour la Weekend Cup 2026 : inscriptions des équipes, catégories et calendrier des rencontres.",
+    "p22.name": "Cabinet dentaire — PWA de gestion",
+    "p22.desc": "Progressive Web App de gestion de cabinet dentaire, conçue en équipe avec Claude Code : je pilote le projet, du cadrage aux livrables.",
+    "p23.name": "Carnet de Santé — Design web",
+    "p23.desc": "Application web interactive de carnet de santé pour adultes : design des parcours, interfaces et gestion de projet web.",
+    "cases.tag": "ÉTUDES DE CAS",
+    "cases.title": "Le problème, la méthode,\nle résultat.",
+    "cases.desc": "Trois missions racontées de bout en bout. Uniquement des faits vérifiables, aucun chiffre inventé.",
+    "cases.read": "Lire l’étude de cas →",
+    "cases.all": "Toutes les études de cas →",
+    "case1.title": "Donner une vitrine et des outils à un projet sportif naissant",
+    "case1.text": "Une jeune entreprise de développement par le sport devait recruter des familles et des équipes sans outils digitaux. Site mobile-first avec inscriptions WhatsApp, puis solution événementielle pour la Weekend Cup 2026.",
+    "case2.title": "Sécuriser le lancement d’une plateforme immobilière",
+    "case2.text": "Avant la mise en ligne, un plan de test de plus de 60 cas (inscription, recherche, paiements Mobile Money, sécurité), des rapports itératifs et une stratégie de lancement.",
+    "case3.title": "Transformer un besoin flou en cahier des charges",
+    "case3.text": "Benchmark argumenté de 5 solutions de gardiennage, puis cahier des charges « DMS 360° » exploitable par l’équipe technique, et site vitrine de l’entreprise.",
+    "q1.q": "Êtes-vous disponible pour un nouveau projet ?",
+    "q1.a": "Oui. En parallèle de mon poste de Directeur Technique chez Sporting 241, je prends des missions ciblées en freelance et via M.G.N CodeWave : sites, PWA, applications mobiles et gestion de projet. Je travaille depuis Libreville, sur place ou à distance.",
+    "q2.q": "Combien de temps prend un projet ?",
+    "q2.a": "Un site vitrine peut être prêt en deux semaines. Un MVP web ou mobile se situe généralement entre six et dix semaines selon le périmètre. Je ne donne de délai ferme qu'après le cadrage : avant, ce serait un chiffre inventé.",
+    "q3.q": "Quelles technologies utilisez-vous ?",
+    "q3.a": "React et Next.js pour le web, Flutter pour iOS et Android, Node.js et Express côté serveur, Firebase, PostgreSQL ou MongoDB selon le besoin. Je conçois pour les connexions variables (offline-first, pages légères) et j'intègre les paiements locaux comme le Mobile Money.",
+    "q4.q": "Comment suivez-vous l'avancement ?",
+    "q4.a": "Sprints de deux semaines avec démo, compte rendu écrit remis sans relance et suivi burn-down. Si un livrable dérive, vous le voyez au sprint suivant, pas à la livraison finale. Un certificat de travail et une lettre de recommandation sont disponibles sur demande.",
+    "q5.q": "Sous combien de temps répondez-vous ?",
+    "q5.a": "Sous 24 heures ouvrées à toute demande envoyée par le formulaire ou par e-mail, et généralement plus vite sur WhatsApp. Ma première réponse vous propose un créneau d'appel pour cadrer votre besoin.",
+    "form.privacy": "Vos données servent uniquement à vous répondre.",
+    "form.privacy.link": "Politique de confidentialité",
+    "footer.privacy": "Confidentialité",
   },
   en: {
     "nav.about": "About",
-    "nav.skills": "Skills",
     "nav.projects": "Projects",
     "nav.services": "Services",
-    "nav.contact": "Contact",
-    "hero.label": "Freelance — available immediately",
     "hero.title1": "Software",
     "hero.title2": "Fullstack & Mobile Engineer",
     "hero.title3": "Founder of MGN CodeWave",
     "hero.subtitle": "Computer & Networks Engineer. I steer digital solutions from requirements analysis to production — web, mobile and PWA. A hybrid profile: I write the code, and I run the project.",
-    "hero.cta1": "Contact me",
     "hero.cta2": "View my projects →",
     "hero.cta3": "Request my CV",
-    "hero.lastmission": "Latest mission: IT Project Manager & Fullstack — Gabon Connect SARLU",
-    "hero.avail": "Short missions, fixed-term or permanent · Libreville, Gabon and remote",
-    "hero.float.org": "Gabon Connect SARLU",
-    "hero.float.role": "IT Project Manager & Fullstack",
     "stats.exp": "Years in tech",
     "stats.projects": "Projects delivered",
     "stats.stack": "Domains mastered",
@@ -335,26 +357,6 @@ const i18n = {
     "val.africa.desc": "Solutions tailored to emerging markets",
     "about.exp.tag": "EXPERIENCE",
     "about.edu.tag": "EDUCATION",
-    "edu1.title": "Web Fullstack Certification",
-    "edu2.title": "Web Fullstack Training",
-    "edu3.title": "State Engineering Degree — Computer Science & Networks",
-    "tl1.title": "IT Project Manager & Fullstack Developer",
-    "tl1.date": "May 2026 – August 2026",
-    "tl1.desc":
-      "End-to-end delivery of a PWA for a major client — needs analysis, specifications, UX wireframes, agile sprints and production deployment. Stack React / Node.js / PostgreSQL, real-time Firebase Firestore and JWT authentication.",
-    "tl.badge": "Recent",
-    "tl2.title": "Digital Consultant & Freelance Entrepreneur",
-    "tl2.date": "November 2025 – present",
-    "tl2.desc":
-      "Full digital design — web, mobile and PWA — for Gabonese SMEs and startups. Technical audits, digital transformation consulting and autonomous project cycle management.",
-    "tl3.title": "Mobile Developer & Project Manager",
-    "tl3.date": "January 2025 – November 2025 · 10 months",
-    "tl3.desc":
-      "Design and delivery of a Flutter iOS & Android mobile app. Clean Architecture / MVC with Provider, Firebase, and optimisation of startup time, animations and battery-memory usage.",
-    "tl4.title": "Frontend Developer & Web Designer",
-    "tl4.date": "March 2024 – June 2024 · 3 months",
-    "tl4.desc":
-      "Web interfaces built with a component-driven approach backed by a shared style guide. REST API integration, Drupal platforms, UX and performance optimisation on iOS & Android.",
     "skills.tag": "TECHNICAL SKILLS",
     "skills.title": "Full stack.\nFrom mobile to cloud.",
     "skills.desc":
@@ -367,7 +369,7 @@ const i18n = {
     "sk.lang": "Languages & Soft Skills",
     "proj.tag": "PROJECTS",
     "proj.title": "What I build.",
-    "proj.desc": "Sixteen delivered projects: client missions in production, Flutter mobile apps, e-commerce and SaaS platforms, editorial sites and technical documentation.",
+    "proj.desc": "Twenty projects: technology leadership at Sporting 241, client missions in production, Flutter mobile apps, e-commerce and SaaS platforms, editorial sites and technical documentation.",
     "filter.all": "All",
     "filter.mobile": "Mobile",
     "filter.web": "Web & platforms",
@@ -494,20 +496,6 @@ const i18n = {
     "m4.out": "Deliverable: acceptance report and operations documentation",
     "faq.tag": "FREQUENTLY ASKED",
     "faq.title": "What people ask me\nbefore signing.",
-    "q1.q": "Are you available right now?",
-    "q1.a": "Yes, immediately. I have been freelancing since November 2025 and I take on one-off missions as well as fixed-term or permanent contracts.",
-    "q2.q": "Do you work remotely, outside Gabon?",
-    "q2.a": "Yes. I am based in Libreville and work remotely for clients in Africa and internationally. My missions at Gabon Connect and the Rabat agency were largely run as coordinated remote work.",
-    "q3.q": "Which technologies do you use?",
-    "q3.a": "React and Next.js on the web, Flutter for iOS and Android, Node.js and Express on the server, Firebase Firestore, PostgreSQL, MySQL or MongoDB depending on the need. The choice is made during framing, based on what you will be able to maintain after me.",
-    "q4.q": "How long does a project take?",
-    "q4.a": "A brochure site takes two to three weeks. A web or mobile MVP usually falls between six and ten weeks depending on scope. I only commit to a firm deadline after framing: before that, it would be a made-up number.",
-    "q5.q": "How do you track progress?",
-    "q5.a": "Two-week sprints with a demo at the end of each, a written report delivered without you having to ask, and burn-down tracking. If a deliverable drifts, you see it at the next sprint, not at final delivery.",
-    "q6.q": "Can you take over a project already under way?",
-    "q6.a": "Yes. I start with a technical audit — state of the code, debt, risks — then hand you a costed, prioritised modernisation plan. You then decide whether you want me to carry it out.",
-    "q7.q": "Do you have verifiable references?",
-    "q7.a": "Yes. A work certificate and a letter of recommendation issued by Gabon Connect SARLU are available on request, along with my referees' contact details.",
     "cont.tag": "CONTACT",
     "cont.title": "Let's talk about your\nnext project.",
     "cont.desc":
@@ -529,13 +517,11 @@ const i18n = {
     "form.opt4": "Node.js Backend",
     "form.opt5": "Other request",
     "footer.rights": "All rights reserved",
-    "footer.top": "Back to top",
     "photo.tag": "WHO I AM",
     "photo.tile": "Projects delivered",
     "photo.title": "State Engineer.\nProduct Builder.",
     "photo.desc":
       "Born in Gabon, trained in Morocco, I'm a software engineer passionate about creating digital solutions with real impact. My approach combines technical rigour, product vision and leadership.",
-    "photo.cta1": "Contact me",
     "photo.cta2": "View my projects →",
     "nav.agency": "My Agency",
     "agency.tag": "MY AGENCY",
@@ -561,6 +547,80 @@ const i18n = {
     "nav.faq": "FAQ",
     "a11y.skip": "Skip to main content",
     "detail.btn": "View details →",
+    "nav.cases": "Case studies",
+    "nav.start": "Start a project",
+    "hero.label": "CTO · Sporting 241 — open to missions",
+    "hero.cta1": "Start a project",
+    "hero.lastmission": "Current role: Chief Technology Officer — Sporting 241",
+    "hero.avail": "Freelance, fixed-term or permanent · Libreville, Gabon and remote",
+    "hero.float.org": "Sporting 241",
+    "hero.float.role": "Chief Technology Officer",
+    "promise.short": "Reply within 24 business hours, faster on WhatsApp.",
+    "promise.long": "Guaranteed reply within 24 business hours.",
+    "photo.cta1": "Start a project",
+    "tl.badge": "Current",
+    "tl0.title": "Chief Technology Officer (CTO)",
+    "tl0.date": "November 2026 – present",
+    "tl0.desc": "Head of technology at a Gabonese sports-for-development company: technology strategy, technical team leadership and design of its digital products. Official website, event management solution and publicly announced projects (Baob Sport shop, Connect Club).",
+    "tl1.title": "IT Project Manager & Fullstack Web Developer",
+    "tl1.date": "May 2026 – August 2026 · 4-month contract",
+    "tl1.desc": "End-to-end delivery of a PWA for a major client: specifications, React + Node.js + PostgreSQL architecture, REST and GraphQL APIs, local payments, Vercel/Railway deployment. Two-week sprints and client missions for Gabonova, AHPAM AssetView and Delta Manga Sécurité.",
+    "tl2.title": "Digital Consultant & Project Lead",
+    "tl2.date": "September 2025 – present",
+    "tl2.desc": "End-to-end digital design (web, mobile, PWA) for Gabonese SMEs and startups, from requirements to support. “Website ready in 2 weeks” offer, technical audits, content creation and social media management.",
+    "tl3.title": "Fullstack Developer & Mobile Project Manager",
+    "tl3.date": "March 2025 – November 2025 · 9-month contract",
+    "tl3.desc": "iOS & Android Flutter app from scratch to production, with a Node.js/Express backend and real-time Firestore. Wrote the specifications, ran the sprints and managed LeBonWaz’s social media.",
+    "tl4.title": "Web Developer (internship)",
+    "tl4.date": "April 2024 – July 2024 · 4 months",
+    "tl4.desc": "Built and shipped websites in an agency setting, wrote web content, met client deadlines and briefs.",
+    "tl5.title": "Sales Agent — call centre",
+    "tl5.date": "September 2023 – November 2023 · 3 months",
+    "tl5.desc": "Customer relations and phone sales: listening, communication and results orientation.",
+    "tl6.title": "WordPress Developer (internship)",
+    "tl6.date": "March 2023 – May 2023 · 3 months",
+    "tl6.desc": "Built WordPress sites and wrote web content; first full-stack development training cycle.",
+    "edu1.title": "Professional certificate — Software Developer Bootcamp",
+    "edu2.title": "FullStack Developer & Web Development (HTML5, CSS)",
+    "edu3.title": "Master’s in Computer Engineering — State Engineering Degree",
+    "about.cert.tag": "CERTIFICATIONS & LANGUAGES",
+    "about.langs": "French (native) · English B1 (intermediate)",
+    "cat.cto": "Technology leadership · Sporting 241",
+    "cat.health": "Health · PWA",
+    "badge.new": "New",
+    "badge.wip": "In progress",
+    "p20.name": "Sporting 241 — Official website",
+    "p20.desc": "Website of a Gabonese sports-for-development company: eight divisions, clubs, events, one-tap WhatsApp sign-up and a 24-hour reply promise.",
+    "p21.name": "Sporting 241 — Event management solution",
+    "p21.desc": "Digital solution for managing sports events, built for the Weekend Cup 2026: team registrations, age categories and match schedule.",
+    "p22.name": "Dental practice — Management PWA",
+    "p22.desc": "Progressive Web App to run a dental practice, built as a team with Claude Code: I lead the project from scoping to delivery.",
+    "p23.name": "Health Record — Web design",
+    "p23.desc": "Interactive web health record for adults: user journeys, interface design and web project management.",
+    "cases.tag": "CASE STUDIES",
+    "cases.title": "The problem, the method,\nthe result.",
+    "cases.desc": "Three missions told end to end. Verifiable facts only, no made-up numbers.",
+    "cases.read": "Read the case study →",
+    "cases.all": "All case studies →",
+    "case1.title": "Giving a young sports venture a storefront and tools",
+    "case1.text": "A young sports-for-development company had to recruit families and teams with no digital tools. A mobile-first site with WhatsApp sign-up, then an event solution for the Weekend Cup 2026.",
+    "case2.title": "De-risking a real estate platform launch",
+    "case2.text": "Before go-live: a 60+ case test plan (sign-up, search, Mobile Money payments, security), iterative reports and a launch strategy.",
+    "case3.title": "Turning a vague need into a usable specification",
+    "case3.text": "A reasoned benchmark of 5 security-guard solutions, then the “DMS 360°” specification the tech team could build from, plus the company website.",
+    "q1.q": "Are you available for a new project?",
+    "q1.a": "Yes. Alongside my CTO role at Sporting 241, I take on focused freelance missions and projects through M.G.N CodeWave: websites, PWAs, mobile apps and project management. I work from Libreville, on site or remotely.",
+    "q2.q": "How long does a project take?",
+    "q2.a": "A brochure site can be ready in two weeks. A web or mobile MVP usually takes six to ten weeks depending on scope. I only commit to a firm deadline after scoping: before that, it would be a made-up number.",
+    "q3.q": "Which technologies do you use?",
+    "q3.a": "React and Next.js on the web, Flutter for iOS and Android, Node.js and Express on the server, Firebase, PostgreSQL or MongoDB as needed. I design for patchy connections (offline-first, lightweight pages) and integrate local payments such as Mobile Money.",
+    "q4.q": "How do you track progress?",
+    "q4.a": "Two-week sprints with a demo, a written report delivered without chasing, and burn-down tracking. If a deliverable drifts, you see it at the next sprint, not at final delivery. A work certificate and a recommendation letter are available on request.",
+    "q5.q": "How fast do you reply?",
+    "q5.a": "Within 24 business hours for any request sent through the form or by email, usually faster on WhatsApp. My first reply offers you a call slot to scope your needs.",
+    "form.privacy": "Your data is only used to reply to you.",
+    "form.privacy.link": "Privacy policy",
+    "footer.privacy": "Privacy",
   },
 };
 
@@ -797,6 +857,12 @@ function handleForm(e) {
     `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(mailSubject)}` +
     `&body=${encodeURIComponent(mailBody)}`;
 
+  // Page de remerciement : on y bascule juste apres l'ouverture du client
+  // mail, pour confirmer la demande et rappeler le delai de reponse.
+  setTimeout(() => {
+    window.location.href = "merci";
+  }, 900);
+
   const status = document.getElementById("formStatus");
   if (status) {
     setLocalizedText(status, t("form.status"));
@@ -822,6 +888,152 @@ document.querySelectorAll(".nav-links a").forEach((a) => {
 
 // PROJECT DETAIL MODAL DATA
 const projectData = {
+  p20: {
+    icon: "globe",
+    cat: {
+      fr: "Direction technique · Sporting 241",
+      en: "Technology leadership · Sporting 241"
+    },
+    title: {
+      fr: "Sporting 241 — Site officiel",
+      en: "Sporting 241 — Official website"
+    },
+    desc: {
+      fr: "Sporting 241 est une entreprise gabonaise de développement par le sport : clubs (Big Man TKD), événements (Weekend Cup 2026), boutique en ligne Baob Sport et d'autres pôles en préparation. En tant que Directeur Technique, j'ai conçu et livré le site officiel : un parcours mobile-first qui transforme la visite en inscription ou en prise de contact.",
+      en: "Sporting 241 is a Gabonese sports-for-development company: clubs (Big Man TKD), events (Weekend Cup 2026), the Baob Sport online shop and more divisions on the way. As CTO, I designed and shipped the official website: a mobile-first journey that turns a visit into a sign-up or a contact."
+    },
+    tags: [
+      "Next.js",
+      "React",
+      "Mobile-first",
+      "SEO",
+      "Open Graph",
+      "WhatsApp"
+    ],
+    highlights: {
+      fr: [
+        "Présentation des huit pôles, des clubs et des événements",
+        "Inscriptions et contact en un geste via WhatsApp",
+        "Promesse de réponse sous 24 h ouvrées affichée dès le hero",
+        "Pages dédiées : pôles, clubs, événements, équipe, réalisations",
+        "Mentions légales et politique de confidentialité"
+      ],
+      en: [
+        "Presents the eight divisions, clubs and events",
+        "One-tap sign-up and contact through WhatsApp",
+        "24-hour reply promise shown right in the hero",
+        "Dedicated pages: divisions, clubs, events, team, achievements",
+        "Legal notice and privacy policy"
+      ]
+    },
+    image: "assets/images/projects/sporting241.webp",
+    imageAlt: "Le site Sporting 241 sur ordinateur et sur mobile",
+    link: "https://sporting241.vercel.app/"
+  },
+  p21: {
+    icon: "chart",
+    cat: {
+      fr: "Direction technique · Sporting 241",
+      en: "Technology leadership · Sporting 241"
+    },
+    title: {
+      fr: "Sporting 241 — Solution événementielle",
+      en: "Sporting 241 — Event management solution"
+    },
+    desc: {
+      fr: "Solution digitale de gestion d'événements sportifs, construite pour la Weekend Cup 2026 : un tournoi de football amateur sur trois week-ends, avec 30 équipes réparties en deux catégories (U7 à U15 et U16 à U23). L'outil centralise les inscriptions, les équipes et le calendrier.",
+      en: "Digital solution for managing sports events, built for the Weekend Cup 2026: an amateur football tournament over three weekends, with 30 teams across two age groups (U7–U15 and U16–U23). The tool centralises registrations, teams and the schedule."
+    },
+    tags: [
+      "Application web",
+      "Inscriptions",
+      "Dashboard",
+      "Gestion d’événements"
+    ],
+    highlights: {
+      fr: [
+        "Inscriptions des équipes centralisées",
+        "Gestion des catégories d'âge",
+        "Calendrier des trois week-ends de compétition",
+        "Tableau de bord pour l'organisation"
+      ],
+      en: [
+        "Centralised team registrations",
+        "Age category management",
+        "Schedule for the three competition weekends",
+        "Dashboard for the organising team"
+      ]
+    },
+    image: "assets/images/projects/sporting241-events.webp",
+    imageAlt: "Illustration du tableau de bord de la solution événementielle Sporting 241",
+    link: "https://event-sport-demo.vercel.app/"
+  },
+  p22: {
+    icon: "shield",
+    cat: {
+      fr: "Santé · PWA",
+      en: "Health · PWA"
+    },
+    title: {
+      fr: "Cabinet dentaire — PWA de gestion",
+      en: "Dental practice — Management PWA"
+    },
+    desc: {
+      fr: "Progressive Web App de gestion de cabinet dentaire, en cours de réalisation depuis septembre 2026. Je pilote le projet et conçois la solution en équipe avec Claude Code.",
+      en: "Progressive Web App to run a dental practice, in progress since September 2026. I lead the project and build the solution as a team with Claude Code."
+    },
+    tags: [
+      "PWA",
+      "React",
+      "Gestion de projet",
+      "Claude Code"
+    ],
+    highlights: {
+      fr: [
+        "Gestion de projet de bout en bout",
+        "Application installable, pensée pour un usage quotidien au cabinet",
+        "Développement assisté par IA avec Claude Code"
+      ],
+      en: [
+        "End-to-end project management",
+        "Installable app designed for daily use at the practice",
+        "AI-assisted development with Claude Code"
+      ]
+    }
+  },
+  p23: {
+    icon: "book",
+    cat: {
+      fr: "Santé · PWA",
+      en: "Health · PWA"
+    },
+    title: {
+      fr: "Carnet de Santé — Design web",
+      en: "Health Record — Web design"
+    },
+    desc: {
+      fr: "Application web interactive de carnet de santé pour adultes (décembre 2025 – février 2026) : design web des parcours et des interfaces, et gestion de projet web.",
+      en: "Interactive web health record for adults (December 2025 – February 2026): web design of journeys and interfaces, and web project management."
+    },
+    tags: [
+      "Design web",
+      "UX",
+      "Figma",
+      "Gestion de projet"
+    ],
+    highlights: {
+      fr: [
+        "Conception des parcours utilisateur",
+        "Design des interfaces",
+        "Gestion de projet web"
+      ],
+      en: [
+        "User journey design",
+        "Interface design",
+        "Web project management"
+      ]
+    }
+  },
   p1: {
     icon: "smartphone",
     cat: { fr: "Application Mobile", en: "Mobile App" },
@@ -1344,8 +1556,22 @@ const projectData = {
 function openModal(id) {
   const d = projectData[id];
   const lang = currentLang;
-  document.getElementById("modalThumb").innerHTML =
-    '<svg class="icon-lg" aria-hidden="true"><use href="#i' + "-" + d.icon + '"/></svg>';
+  const thumb = document.getElementById("modalThumb");
+  if (d.image) {
+    thumb.classList.add("modal-thumb--img");
+    thumb.innerHTML = "";
+    const img = document.createElement("img");
+    img.src = d.image;
+    img.alt = d.imageAlt || "";
+    img.width = 1200;
+    img.height = 750;
+    img.decoding = "async";
+    thumb.appendChild(img);
+  } else {
+    thumb.classList.remove("modal-thumb--img");
+    thumb.innerHTML =
+      '<svg class="icon-lg" aria-hidden="true"><use href="#i' + "-" + d.icon + '"/></svg>';
+  }
   document.getElementById("modalCat").textContent = d.cat[lang];
   document.getElementById("modalTitle").textContent = d.title[lang];
   document.getElementById("modalDesc").textContent = d.desc[lang];
@@ -1386,10 +1612,21 @@ function openModal(id) {
 
   document.getElementById("modalOverlay").classList.add("open");
   document.body.style.overflow = "hidden";
+  // ux.js agrandit la fenetre depuis la carte cliquee (continuite visuelle).
+  if (window.uxOpenModal) window.uxOpenModal(id);
+  document.querySelector("#modalBox .modal-close")?.focus({ preventScroll: true });
 }
 function closeModal() {
-  document.getElementById("modalOverlay").classList.remove("open");
-  document.body.style.overflow = "";
+  const overlay = document.getElementById("modalOverlay");
+  if (!overlay.classList.contains("open")) return;
+  const done = () => {
+    overlay.classList.remove("open", "closing");
+    document.body.style.overflow = "";
+    if (window.__lastModalTrigger) window.__lastModalTrigger.focus?.();
+  };
+  // ux.js anime la fermeture (retour vers la carte) si disponible.
+  if (window.uxCloseModal) window.uxCloseModal(done);
+  else done();
 }
 function closeModalOnOverlay(e) {
   if (e.target === document.getElementById("modalOverlay")) closeModal();
