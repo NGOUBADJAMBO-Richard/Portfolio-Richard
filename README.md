@@ -75,8 +75,6 @@ partagent `css/styles.css`, `js/page.js`
 - **Google Analytics** : remplacer `G-XXXXXXXXXX` dans `js/analytics.js`. Tant
   que l'ID est le modèle, rien n'est chargé. GA ne se charge qu'après
   consentement.
-- **Photo d'équipe** : déposer `assets/images/equipe-mgn.webp` et retirer
-  `hidden` sur `<figure class="team-photo">` (section Mon Agence).
 - **Avis clients** : un modèle commenté suit la recommandation dans
   `#testimonial`. N'y mettre que de vrais avis, avec l'accord du client.
 
