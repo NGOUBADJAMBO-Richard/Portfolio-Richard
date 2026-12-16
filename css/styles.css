@@ -4568,6 +4568,7 @@ body.subpage main {
   display: grid;
   gap: var(--s2);
 }
+.consent-panel[hidden] { display: none; }
 .consent-option {
   display: flex;
   gap: var(--s2);
