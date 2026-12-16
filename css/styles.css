@@ -4581,15 +4581,30 @@ body.subpage main {
 .consent-actions .btn-sm { min-height: 44px; }
 
 /* Lien "Gerer les cookies" : un bouton qui a l'allure d'un lien de pied de page. */
+/* Meme rendu que les liens voisins (.footer-links a) : les styles globaux
+   des boutons (taille, hauteur mini, couleur) ne doivent pas s'appliquer. */
 .footer-links button.link-btn {
-  background: none;
+  appearance: none;
+  background: transparent;
   border: 0;
   padding: 0;
+  margin: 0;
+  min-height: 0;
+  min-width: 0;
   font: inherit;
-  color: inherit;
+  font-size: 0.8rem;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: var(--ink-2);
+  vertical-align: baseline;
+  box-shadow: none;
+  transform: none;
   cursor: pointer;
 }
-.footer-links button.link-btn:hover { color: var(--accent-ink); }
+.footer-links button.link-btn:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
 
 /* Champ piege anti-spam : hors ecran, ignore par les lecteurs d'ecran. */
 .hp-field {
