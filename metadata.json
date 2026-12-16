@@ -391,8 +391,7 @@
         "Firebase",
         "Node.js",
         "Stripe"
-      ],
-      "repository": "https://github.com/NGOUBADJAMBO-Richard/flutter_wazup"
+      ]
     },
     {
       "id": "p1",
@@ -545,9 +544,7 @@
         "OAuth2",
         "Webhooks",
         "Mobile Money"
-      ],
-      "link": "https://ngoubadjambo-richard.github.io/Documentation-API-Airtel/",
-      "repository": "https://github.com/NGOUBADJAMBO-Richard/Documentation-API-Airtel"
+      ]
     },
     {
       "id": "p18",

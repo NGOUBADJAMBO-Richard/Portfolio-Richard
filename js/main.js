@@ -334,6 +334,9 @@ const i18n = {
     "form.privacy": "Vos données servent uniquement à vous répondre.",
     "form.privacy.link": "Politique de confidentialité",
     "footer.privacy": "Confidentialité",
+    "footer.legal": "Mentions légales",
+    "footer.cgu": "CGU",
+    "footer.cookies": "Gérer les cookies",
   },
   en: {
     "nav.about": "About",
@@ -643,6 +646,9 @@ const i18n = {
     "form.privacy": "Your data is only used to reply to you.",
     "form.privacy.link": "Privacy policy",
     "footer.privacy": "Privacy",
+    "footer.legal": "Legal notice",
+    "footer.cgu": "Terms of use",
+    "footer.cookies": "Manage cookies",
   },
 };
 
@@ -857,10 +863,58 @@ function toggleMenu() {
  * affiche un repli explicite (email direct + WhatsApp) car certains
  * navigateurs bloquent silencieusement l'ouverture d'un mailto.
  */
+// Anti-spam du formulaire (cote navigateur : le formulaire ouvre la
+// messagerie du visiteur, aucun serveur ne recoit la requete).
+const FORM_OPENED_AT = Date.now();
+const FORM_MIN_MS = 3000;
+const FORM_MAX_PER_HOUR = 3;
+const FORM_LOG_KEY = "portfolio-richard:form-sends";
+
+function recentSends() {
+  try {
+    const log = JSON.parse(localStorage.getItem(FORM_LOG_KEY) || "[]");
+    const dayAgo = Date.now() - 24 * 3600e3;
+    return Array.isArray(log) ? log.filter((t) => typeof t === "number" && t > dayAgo) : [];
+  } catch {
+    return [];
+  }
+}
+
+function formSpamReason(data) {
+  if (String(data.get("website") || "") !== "") return "bot";
+  if (Date.now() - FORM_OPENED_AT < FORM_MIN_MS) return "fast";
+  const hourAgo = Date.now() - 3600e3;
+  if (recentSends().filter((t) => t > hourAgo).length >= FORM_MAX_PER_HOUR) return "limit";
+  return null;
+}
+
 function handleForm(e) {
   e.preventDefault();
   const form = e.target;
   const data = new FormData(form);
+  const reason = formSpamReason(data);
+  const err = document.getElementById("formError");
+  if (reason) {
+    // Un robot qui remplit le champ piege ne recoit aucun indice.
+    if (reason !== "bot" && err) {
+      err.textContent =
+        reason === "fast"
+          ? currentLang === "fr"
+            ? "Merci de prendre quelques secondes pour relire votre message, puis renvoyez-le."
+            : "Please take a few seconds to review your message, then send it again."
+          : currentLang === "fr"
+            ? "Vous avez déjà envoyé plusieurs messages cette heure-ci. Écrivez-moi plutôt sur WhatsApp."
+            : "You have already sent several messages this hour. Please reach me on WhatsApp instead.";
+      err.hidden = false;
+    }
+    return;
+  }
+  if (err) err.hidden = true;
+  try {
+    localStorage.setItem(FORM_LOG_KEY, JSON.stringify([...recentSends(), Date.now()]));
+  } catch {
+    /* stockage indisponible : la limite ne s'applique pas, le piege et le delai restent */
+  }
   const name = String(data.get("name") || "").trim();
   const email = String(data.get("email") || "").trim();
   const subject = String(data.get("subject") || "").trim();
@@ -1414,7 +1468,6 @@ const projectData = {
         "100% shared code between iOS and Android",
       ],
     },
-    repo: "https://github.com/NGOUBADJAMBO-Richard/flutter_wazup",
   },
   p11: {
     icon: "cart",
@@ -1696,8 +1749,6 @@ const projectData = {
         "Security best practices and test/production separation",
       ],
     },
-    link: "https://ngoubadjambo-richard.github.io/Documentation-API-Airtel/",
-    repo: "https://github.com/NGOUBADJAMBO-Richard/Documentation-API-Airtel",
   },
 };
 

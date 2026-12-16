@@ -40,7 +40,8 @@ document.write('<base href="'+(location.hostname.endsWith("github.io")?"/Portfol
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"/></noscript>
 <link rel="stylesheet" href="css/styles.css"/>
 </head>
 <body class="subpage">
@@ -120,13 +121,16 @@ document.write('<base href="'+(location.hostname.endsWith("github.io")?"/Portfol
       <a href="./#faq">FAQ</a>
       <a href="./#contact">Contact</a>
       <a href="confidentialite">Confidentialité</a>
-      <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mentions-legales">Mentions légales</a>
+      <a href="cgu">CGU</a>
+      <button type="button" class="link-btn" data-consent-open>Gérer les cookies</button>
+      <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
   </div>
 </footer>
 <aside class="mobile-cta visible" aria-label="Contact rapide">
   <a href="./#contact" class="btn-primary mobile-cta-main">Démarrer un projet</a>
-  <a href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." class="mobile-cta-icon" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+  <a href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." class="mobile-cta-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
   <a href="tel:+24166198918" class="mobile-cta-icon" aria-label="Appeler"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
 </aside>
 <script src="js/bg.js" defer></script>
