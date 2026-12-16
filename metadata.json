@@ -164,7 +164,7 @@
     {
       "id": "projects",
       "title": "Projets",
-      "content": "Vingt projets filtrables avec modales détaillées"
+      "content": "Vingt-quatre projets filtrables avec modales détaillées"
     },
     {
       "id": "github-dashboard",
@@ -293,15 +293,15 @@
     {
       "id": "p21",
       "name": "Sporting 241 — Solution événementielle",
-      "description": "Solution digitale de gestion d'événements sportifs, construite pour la Weekend Cup 2026 : un tournoi de football amateur sur trois week-ends, avec 30 équipes réparties en deux catégories (U7 à U15 et U16 à U23). L'outil centralise les inscriptions, les équipes et le calendrier.",
+      "description": "Events Sporting, la plateforme des événements sportifs de Sporting 241 à Libreville. Le participant choisit son événement et sa catégorie, paie depuis son téléphone en Airtel Money ou Moov Money et reçoit un billet QR à présenter à l'entrée. Elle a d'abord servi à la Weekend Cup 2026, un tournoi de football amateur sur trois week-ends avec 30 équipes en deux catégories (U7 à U15 et U16 à U23).",
       "category": "client",
       "technologies": [
         "Application web",
-        "Gestion d’événements",
-        "Inscriptions",
-        "Dashboard"
+        "Mobile Money",
+        "Billet QR",
+        "Inscriptions"
       ],
-      "link": "https://event-sport-demo.vercel.app/"
+      "link": "https://events-sporting.vercel.app/"
     },
     {
       "id": "p22",
@@ -363,7 +363,22 @@
         "Benchmark",
         "Cahier des charges",
         "Reporting"
-      ]
+      ],
+      "link": "https://www.dms-gabon.com/"
+    },
+    {
+      "id": "p24",
+      "name": "DMS Project Manager Pro — Pilotage de projet",
+      "description": "Outil de pilotage du projet Delta Manga Sécurité : tableau de bord d'avancement, jalons et livrables, suivi des réseaux sociaux, tickets, réunions et reporting hebdomadaire et mensuel. Les données restent dans le navigateur et s'exportent ou s'importent en un clic.",
+      "category": "client",
+      "technologies": [
+        "Dashboard",
+        "Gestion de projet",
+        "Reporting",
+        "HTML / CSS / JS"
+      ],
+      "link": "https://crm-gestion-pro.vercel.app/",
+      "repository": "https://github.com/NGOUBADJAMBO-Richard/CRM-Gestion-Pro"
     },
     {
       "id": "p10",
@@ -415,7 +430,48 @@
         "CRM",
         "Analytics"
       ],
-      "link": "https://gestion-des-prospects.vercel.app/dashboard"
+      "link": "https://gestion-des-prospects.vercel.app/"
+    },
+    {
+      "id": "p25",
+      "name": "Asaph Music — École de musique",
+      "description": "Site d'Asaph Music, école de musique chrétienne à A.C Rabat : cours en présentiel de piano, guitare, batterie et chant chaque dimanche. Le site présente les formations, le planning et l'évaluation, et renvoie vers l'inscription en ligne. Site statique et léger, bilingue FR/EN, avec mode clair et sombre.",
+      "category": "web",
+      "technologies": [
+        "HTML / CSS / JS",
+        "Bilingue FR/EN",
+        "Responsive",
+        "Google Forms"
+      ],
+      "link": "https://asaph-music.vercel.app/",
+      "repository": "https://github.com/NGOUBADJAMBO-Richard/Asaph-Music"
+    },
+    {
+      "id": "p26",
+      "name": "Quiz Culture Générale — Jeu web",
+      "description": "Mini-jeu de quiz de culture générale en HTML, CSS et JavaScript natif, sans framework. Il embarque 1 000 questions par langue, mélangées à chaque partie, et fonctionne entièrement dans le navigateur, sans API distante.",
+      "category": "web",
+      "technologies": [
+        "JavaScript",
+        "ES Modules",
+        "Bilingue FR/EN",
+        "Sans serveur"
+      ],
+      "link": "https://jeu-ludique-s7h8.vercel.app/",
+      "repository": "https://github.com/NGOUBADJAMBO-Richard/Jeu-Ludique"
+    },
+    {
+      "id": "p27",
+      "name": "GitHub Pulse — Dashboard de données GitHub",
+      "description": "Tableau de bord bilingue des données d'un compte GitHub : profil, dépôts, indicateurs clés, langages dominants, topics et activité sur 12 mois. Un proxy Node.js récupère les données côté serveur pour que le jeton GitHub ne soit jamais exposé au navigateur.",
+      "category": "web",
+      "technologies": [
+        "Node.js",
+        "API GitHub",
+        "SCSS",
+        "Dashboard"
+      ],
+      "repository": "https://github.com/NGOUBADJAMBO-Richard/Dashboard-de-donnees-GitHub"
     },
     {
       "id": "p11",
@@ -527,7 +583,7 @@
         "Figma",
         "Product Ops"
       ],
-      "link": "https://codewave-psi.vercel.app/"
+      "link": "https://ngoubadjambo-richard.github.io/CodeWave/"
     }
   ],
   "i18n": {
@@ -627,9 +683,9 @@
   ],
   "metadata": {
     "created": "2024-01-15",
-    "updated": "2026-12-08",
+    "updated": "2026-12-16",
     "version": "1.0.0",
-    "lastReviewDate": "2026-12-08",
-    "nextReviewDate": "2027-03-08"
+    "lastReviewDate": "2026-12-16",
+    "nextReviewDate": "2027-03-16"
   }
 }
