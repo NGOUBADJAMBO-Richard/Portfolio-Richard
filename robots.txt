@@ -13,6 +13,9 @@ Disallow: /server.js
 Disallow: /package.json
 Disallow: /package-lock.json
 Disallow: /.env
+Disallow: /color-palette.html
+Disallow: /portfolio/
+Disallow: /docs/
 
 # Archive.org : pas d'archivage du portfolio
 User-agent: archive.org_bot

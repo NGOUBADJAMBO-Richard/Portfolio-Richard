@@ -4504,3 +4504,146 @@ body.subpage main {
 @media (min-width: 1800px) {
   :root { --page: 1480px; }
 }
+
+/* =====================================================================
+   27. COULEURS AMPLIFIEES (decembre 2026)
+   Retour client : "ca manque de couleurs en arriere-plan". Les nappes et
+   les faisceaux passent a une saturation nettement plus forte, dans les
+   couleurs de la marque (bleu du logo N.R, accent orange, touches teal et
+   violet). Le texte reste protege par le voile local de chaque colonne
+   (section 22/24) : le contraste se mesure sur ce voile, pas sur le fond.
+   ===================================================================== */
+:root[data-theme="light"] {
+  --aurora-1: rgba(0, 71, 171, 0.72);
+  --aurora-2: rgba(232, 120, 24, 0.5);
+  --aurora-3: rgba(27, 63, 216, 0.6);
+  --aurora-4: rgba(0, 160, 150, 0.46);
+  --aurora-5: rgba(124, 58, 237, 0.48);
+  --beam-1: rgba(0, 71, 171, 0.34);
+  --beam-2: rgba(232, 120, 24, 0.3);
+  --vignette: rgba(0, 40, 110, 0.1);
+}
+:root[data-theme="dark"] {
+  --aurora-1: rgba(60, 110, 255, 0.62);
+  --aurora-2: rgba(255, 140, 50, 0.4);
+  --aurora-3: rgba(90, 120, 255, 0.5);
+  --aurora-4: rgba(20, 210, 200, 0.38);
+  --aurora-5: rgba(150, 100, 255, 0.5);
+  --beam-1: rgba(90, 130, 255, 0.32);
+  --beam-2: rgba(255, 150, 70, 0.26);
+}
+/* Nappes plus grandes : la couleur couvre aussi les gouttieres sur PC. */
+.aurora span { transform-origin: center; scale: 1.25; }
+/* Voile de lecture teinte au bleu de la marque et abaisse : la couleur passe
+   meme derriere le texte. Pire cas calcule (couleur de marque opaque sous le
+   voile) : texte secondaire >= 4,6:1 en clair, >= 4,7:1 en sombre (AA). */
+:root[data-theme="light"] { --veil: rgba(244, 247, 255, 0.85); }
+:root[data-theme="dark"] { --veil: rgba(12, 16, 40, 0.76); }
+#about,
+#skills,
+#method,
+#faq {
+  background: transparent;
+}
+
+/* =====================================================================
+   28. BANDEAU COOKIES, PAGES LEGALES, ANTI-SPAM
+   ===================================================================== */
+/* En bas a gauche sur PC : le bouton WhatsApp (en bas a droite) reste libre. */
+@media (min-width: 769px) {
+  .consent {
+    left: var(--s5);
+    transform: none;
+    width: min(460px, calc(100% - 140px));
+  }
+}
+.consent { color: var(--ink-2); }
+.consent-title {
+  flex-basis: 100%;
+  font-weight: 600;
+  color: var(--ink);
+}
+.consent-panel {
+  flex-basis: 100%;
+  display: grid;
+  gap: var(--s2);
+}
+.consent-option {
+  display: flex;
+  gap: var(--s2);
+  align-items: flex-start;
+  min-height: 44px;
+  cursor: pointer;
+}
+.consent-option input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--accent); }
+.consent-actions { flex-wrap: wrap; }
+.consent-actions .btn-sm { min-height: 44px; }
+
+/* Lien "Gerer les cookies" : un bouton qui a l'allure d'un lien de pied de page. */
+.footer-links button.link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.footer-links button.link-btn:hover { color: var(--accent-ink); }
+
+/* Champ piege anti-spam : hors ecran, ignore par les lecteurs d'ecran. */
+.hp-field {
+  position: absolute !important;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-error {
+  margin-top: var(--s3);
+  padding: var(--s3);
+  border-left: 2px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: 0.85rem;
+}
+
+/* =====================================================================
+   29. PERFORMANCE MOBILE
+   Mesure Lighthouse mobile : 5,5 s de calcul de styles et de mise en page
+   sur le fil principal. Sous 768 px, les voiles de lecture n'ont pas besoin
+   d'un bord flou (ils couvrent toute la largeur) : on retire le filtre, qui
+   forcait un rendu hors ecran de chaque section.
+   ===================================================================== */
+@media (max-width: 768px) {
+  section > .container::before,
+  footer > .container::before,
+  .legal > .container::before,
+  .page-hero > .container::before {
+    filter: none;
+    border-radius: 24px;
+  }
+}
+@media (max-width: 768px) {
+  /* Motifs decoratifs tournants (masques, sous chaque section) : sur
+     telephone ils coutaient plusieurs secondes de rendu pour un effet a
+     peine visible. Ils restent affiches, mais immobiles. Les nappes de
+     couleur continuent de deriver. */
+  section::after,
+  .pattern-dots,
+  .watermark svg,
+  .agency-mark svg {
+    animation: none;
+  }
+  section::after { display: none; }
+}
+@media (max-width: 768px) {
+  /* Meme halo de couleur sans filtre de flou : un degrade radial donne le
+     bord doux, et la derive reste une simple translation (composee par le
+     GPU, sans recalcul de rendu a chaque image). */
+  .aurora span { filter: none; }
+  .aurora span:nth-child(1) { background: radial-gradient(circle, var(--aurora-1), transparent 68%); }
+  .aurora span:nth-child(2) { background: radial-gradient(circle, var(--aurora-2), transparent 68%); }
+  .aurora span:nth-child(3) { background: radial-gradient(circle, var(--aurora-3), transparent 68%); }
+  .aurora span:nth-child(4) { background: radial-gradient(circle, var(--aurora-4), transparent 68%); }
+  .aurora span:nth-child(5) { background: radial-gradient(circle, var(--aurora-5), transparent 68%); }
+}

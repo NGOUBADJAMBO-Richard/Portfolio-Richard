@@ -5,7 +5,7 @@ const ASSETS_TO_CACHE = [
   "/index.html",
   "/css/style.css",
   "/js/main.js",
-  "/assets/img/R N.png",
+  "/assets/images/icon-192.png",
 ];
 
 // Installation du Service Worker

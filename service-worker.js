@@ -11,7 +11,7 @@ const ASSETS_TO_CACHE = [
   "/css/hero-content.css",
   "/js/main.js",
   "/js/monitoring.js",
-  "/assets/img/R N.png",
+  "/assets/images/icon-192.png",
 ];
 
 // Installation du Service Worker

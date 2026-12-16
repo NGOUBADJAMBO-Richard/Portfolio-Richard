@@ -48,7 +48,7 @@
       ],
       "image": {
         "@type": "ImageObject",
-        "url": "https://portfolio-richard.vercel.app/assets/images/Richard.png",
+        "url": "https://portfolio-richard.vercel.app/assets/images/richard-800.jpg",
         "width": 1200,
         "height": 630
       },
@@ -111,7 +111,7 @@
       ],
       "logo": {
         "@type": "ImageObject",
-        "url": "https://portfolio-richard.vercel.app/assets/images/MGN_Logo.png",
+        "url": "https://portfolio-richard.vercel.app/assets/images/mgn-logo.png",
         "width": 400,
         "height": 400
       }
@@ -168,7 +168,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://portfolio-richard.vercel.app/assets/images/Richard.png",
+        "url": "https://portfolio-richard.vercel.app/assets/images/richard-800.jpg",
         "width": 1200,
         "height": 630
       },
@@ -197,7 +197,7 @@
       "@id": "https://portfolio-richard.vercel.app/#localbusiness",
       "name": "M.G.N CodeWave",
       "description": "Agence digitale spécialisée en solutions mobiles et web",
-      "image": "https://portfolio-richard.vercel.app/assets/images/MGN_Logo.png",
+      "image": "https://portfolio-richard.vercel.app/assets/images/mgn-logo.png",
       "url": "https://mgncodewavedev.com",
       "email": "contact@mgncodewavedev.com",
       "telephone": "",

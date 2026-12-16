@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Une URL par page reelle. Les ancres (#projects...) ne sont pas des pages
-     distinctes pour les moteurs : elles n'ont rien a faire ici. -->
+     distinctes pour les moteurs. Les anciennes pages portfolio/*.html sont
+     redirigees vers la section Projets (vercel.json) : elles n'y figurent pas. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://portfolio-richard.vercel.app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,16 +17,56 @@
       <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/sporting241.webp</image:loc>
       <image:title>Site officiel Sporting 241</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/events-sporting.webp</image:loc>
+      <image:title>Events Sporting — inscriptions et billets QR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/dms-gabon.webp</image:loc>
+      <image:title>Site de Delta Manga Sécurité</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/crm-gestion-pro.webp</image:loc>
+      <image:title>DMS Project Manager Pro</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/codewave.webp</image:loc>
+      <image:title>Site M.G.N CodeWave</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/asaph-music.webp</image:loc>
+      <image:title>Site Asaph Music</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/jeu-ludique.webp</image:loc>
+      <image:title>Quiz Culture Générale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://portfolio-richard.vercel.app/assets/images/projects/gestion-des-prospects.webp</image:loc>
+      <image:title>Plateforme LMS de gestion des prospects</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://portfolio-richard.vercel.app/etudes-de-cas</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://portfolio-richard.vercel.app/confidentialite</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://portfolio-richard.vercel.app/mentions-legales</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://portfolio-richard.vercel.app/cgu</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

@@ -68,14 +68,15 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net"/>
 
 <!-- Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"/></noscript>
 
 <!-- Stylesheet -->
 <script>
 /* Theme applique avant le rendu (main.js est differe) : pas de flash clair -> sombre. */
 (function(){try{var p=JSON.parse(localStorage.getItem("portfolio-richard:prefs")||"{}");var t=p.theme==="light"||p.theme==="dark"?p.theme:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 </script>
-<link rel="preload" as="image" href="assets/images/richard-800.webp" type="image/webp" fetchpriority="high"/>
+<link rel="preload" as="image" href="assets/images/richard-800.webp" imagesrcset="assets/images/richard-480.webp 480w, assets/images/richard-800.webp 800w" imagesizes="(max-width: 768px) 80vw, 420px" type="image/webp" fetchpriority="high"/>
 <link rel="stylesheet" href="css/styles.css"/>
 <!-- DONNEES STRUCTUREES — generees depuis metadata.json et la FAQ de la page -->
 <script type="application/ld+json">
@@ -519,8 +520,7 @@
             "keywords": "API REST, OAuth2, Webhooks, Mobile Money",
             "creator": {
               "@id": "https://portfolio-richard.vercel.app/#person"
-            },
-            "url": "https://ngoubadjambo-richard.github.io/Documentation-API-Airtel/"
+            }
           }
         },
         {
@@ -995,7 +995,7 @@
           <div class="photo-tile-label" data-i18n="photo.tile">Projets livrés</div>
         </div>
         <div class="photo-logo-box">
-          <img src="assets/images/mgn-logo.png" alt="Logo de M.G.N CodeWave, studio digital fondé par Richard NGOUBADJAMBO" width="256" height="256" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div class=&quot;logo-fallback logo-fallback--lg&quot;>MGN<span>CODEWAVE</span></div>'"/>
+          <img src="assets/images/mgn-logo.webp" alt="Logo de M.G.N CodeWave, studio digital fondé par Richard NGOUBADJAMBO" width="256" height="256" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div class=&quot;logo-fallback logo-fallback--lg&quot;>MGN<span>CODEWAVE</span></div>'"/>
         </div>
       </div>
       <div class="photo-content reveal">
@@ -1407,7 +1407,7 @@
             <span class="project-tag">E-Learning</span>
             <span class="project-tag">Gamification</span>
           </div>
-          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p14-name" onclick="event.stopPropagation();openModal('p14')">Voir les détails →</button><a class="project-live" href="https://justin-patoki-site.vercel.app/" target="_blank" rel="noopener" data-i18n="live.btn" aria-describedby="p14-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p14-name" onclick="event.stopPropagation();openModal('p14')">Voir les détails →</button><a class="project-live" href="https://justin-patoki-site.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="live.btn" aria-describedby="p14-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
         </div>
       </article>
       <article class="project-card reveal" data-cat="web" onclick="openModal('p15')">
@@ -1421,7 +1421,7 @@
             <span class="project-tag">Data viz</span>
             <span class="project-tag">HTML5 / CSS3</span>
           </div>
-          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p15-name" onclick="event.stopPropagation();openModal('p15')">Voir les détails →</button><a class="project-live" href="https://decouvre-qui-tu-es.vercel.app/" target="_blank" rel="noopener" data-i18n="live.btn" aria-describedby="p15-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p15-name" onclick="event.stopPropagation();openModal('p15')">Voir les détails →</button><a class="project-live" href="https://decouvre-qui-tu-es.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="live.btn" aria-describedby="p15-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
         </div>
       </article>
       <article class="project-card reveal" data-cat="web" onclick="openModal('p16')">
@@ -1435,7 +1435,7 @@
             <span class="project-tag">Accessibilité</span>
             <span class="project-tag">WCAG 2.1</span>
           </div>
-          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p16-name" onclick="event.stopPropagation();openModal('p16')">Voir les détails →</button><a class="project-live" href="https://edition-lampe-a-mes-pieds.vercel.app/" target="_blank" rel="noopener" data-i18n="live.btn" aria-describedby="p16-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p16-name" onclick="event.stopPropagation();openModal('p16')">Voir les détails →</button><a class="project-live" href="https://edition-lampe-a-mes-pieds.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="live.btn" aria-describedby="p16-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
         </div>
       </article>
       <article class="project-card reveal" data-cat="web" onclick="openModal('p17')">
@@ -1449,7 +1449,7 @@
             <span class="project-tag">CMS</span>
             <span class="project-tag">Community</span>
           </div>
-          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p17-name" onclick="event.stopPropagation();openModal('p17')">Voir les détails →</button><a class="project-live" href="https://grace-deployee.vercel.app/" target="_blank" rel="noopener" data-i18n="live.btn" aria-describedby="p17-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p17-name" onclick="event.stopPropagation();openModal('p17')">Voir les détails →</button><a class="project-live" href="https://grace-deployee.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="live.btn" aria-describedby="p17-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
         </div>
       </article>
       <article class="project-card reveal" data-cat="web" onclick="openModal('p19')">
@@ -1464,7 +1464,7 @@
             <span class="project-tag">Webhooks</span>
             <span class="project-tag">Mobile Money</span>
           </div>
-          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p19-name" onclick="event.stopPropagation();openModal('p19')">Voir les détails →</button><a class="project-live" href="https://ngoubadjambo-richard.github.io/Documentation-API-Airtel/" target="_blank" rel="noopener" data-i18n="live.btn" aria-describedby="p19-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p19-name" onclick="event.stopPropagation();openModal('p19')">Voir les détails →</button></div>
         </div>
       </article>
       <article class="project-card reveal" data-cat="web" onclick="openModal('p18')">
@@ -1478,7 +1478,7 @@
             <span class="project-tag">CSS3</span>
             <span class="project-tag">Flexbox</span>
           </div>
-          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p18-name" onclick="event.stopPropagation();openModal('p18')">Voir les détails →</button><a class="project-live" href="https://booki-projet.vercel.app/" target="_blank" rel="noopener" data-i18n="live.btn" aria-describedby="p18-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
+          <div class="project-actions"><button type="button" class="btn-secondary btn-sm" data-i18n="detail.btn" aria-describedby="p18-name" onclick="event.stopPropagation();openModal('p18')">Voir les détails →</button><a class="project-live" href="https://booki-projet.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="live.btn" aria-describedby="p18-name" onclick="event.stopPropagation()">Voir en ligne ↗</a></div>
         </div>
       </article>
       <article class="project-card reveal" data-cat="web" onclick="openModal('p2')">
@@ -1708,7 +1708,7 @@
           <span class="badge">WordPress</span>
         </div>
         <div class="agency-ctas">
-          <a href="https://codewave-psi.vercel.app/" target="_blank" rel="noopener" class="btn-primary" data-i18n="agency.cta1">Visiter le studio ↗</a>
+          <a href="https://codewave-psi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="agency.cta1">Visiter le studio ↗</a>
           <a href="#contact" class="btn-secondary" data-i18n="agency.cta2">Démarrer un projet</a>
         </div>
       </div>
@@ -1831,21 +1831,21 @@
               <div class="cl-val">+241&nbsp;66&nbsp;19&nbsp;89&nbsp;18</div>
             </div>
           </a>
-          <a href="https://wa.me/24174676741" target="_blank" rel="noopener" class="contact-link">
+          <a href="https://wa.me/24174676741" target="_blank" rel="noopener noreferrer" class="contact-link">
             <div class="cl-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
             <div>
               <div class="cl-label">WhatsApp</div>
               <div class="cl-val">+241&nbsp;074&nbsp;67&nbsp;67&nbsp;41</div>
             </div>
           </a>
-          <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener" class="contact-link">
+          <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener noreferrer" class="contact-link">
             <div class="cl-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></div>
             <div>
               <div class="cl-label">LinkedIn</div>
               <div class="cl-val">NGOUBADJAMBO Richard</div>
             </div>
           </a>
-          <a href="https://ngoubadjambo-richard.github.io/Portfolio-Richard/" target="_blank" rel="noopener" class="contact-link">
+          <a href="https://ngoubadjambo-richard.github.io/Portfolio-Richard/" target="_blank" rel="noopener noreferrer" class="contact-link">
             <div class="cl-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div>
             <div>
               <div class="cl-label" data-i18n="cont.portfolio">Portfolio actuel</div>
@@ -1863,6 +1863,11 @@
       </div>
       <div class="contact-form">
         <form onsubmit="handleForm(event)">
+          <!-- Anti-spam : champ piege invisible, laisse vide par les humains -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="fWebsite">Site web</label>
+            <input type="text" id="fWebsite" name="website" tabindex="-1" autocomplete="off"/>
+          </div>
           <div class="form-row">
             <div class="form-group">
               <label for="fName" data-i18n="form.name">Nom complet</label>
@@ -1890,8 +1895,9 @@
           <button type="submit" class="btn-primary btn-block btn-lg" data-i18n="form.send">Ouvrir mon client mail</button>
           <p class="form-hint"><span data-i18n="form.privacy">Vos données servent uniquement à vous répondre.</span> <a href="confidentialite" class="text-link" data-i18n="form.privacy.link">Politique de confidentialité</a></p>
           <p class="form-hint" data-i18n="form.hint">Le message est préparé dans votre logiciel de messagerie — rien n'est envoyé à votre insu.</p>
+          <p class="form-error" id="formError" role="alert" hidden></p>
           <p class="form-status" id="formStatus" role="status" hidden data-i18n="form.status">Votre client mail devrait s'ouvrir avec le message prérempli. S'il ne s'ouvre pas, écrivez directement à mbouandagnanga18@gmail.com ou passez par WhatsApp.</p>
-          <a class="form-fallback" id="formWhatsapp" href="https://wa.me/24174676741" target="_blank" rel="noopener" data-i18n="form.wa">Envoyer plutôt par WhatsApp ↗</a>
+          <a class="form-fallback" id="formWhatsapp" href="https://wa.me/24174676741" target="_blank" rel="noopener noreferrer" data-i18n="form.wa">Envoyer plutôt par WhatsApp ↗</a>
         </form>
       </div>
     </div>
@@ -1921,8 +1927,8 @@
     </div>
     <div class="modal-footer">
       <a href="https://wa.me/24174676741?text=Bonjour,%20je%20souhaite%20discuter%20de%20mon%20projet." class="btn-primary btn-lg" onclick="closeModal()" id="modalCta">Discuter de ce projet</a>
-      <a href="https://codewave-psi.vercel.app/" target="_blank" rel="noopener" class="btn-secondary" id="modalLink">Voir le projet en ligne →</a>
-      <a href="https://github.com/NGOUBADJAMBO-Richard" target="_blank" rel="noopener" class="btn-secondary" id="modalRepo">Code source GitHub</a>
+      <a href="https://codewave-psi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalLink">Voir le projet en ligne →</a>
+      <a href="https://github.com/NGOUBADJAMBO-Richard" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalRepo">Code source GitHub</a>
     </div>
   </div>
 </div>
@@ -1937,8 +1943,11 @@
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a href="#mgn-agency" data-i18n="nav.agency">Mon Agence</a>
       <a href="confidentialite" data-i18n="footer.privacy">Confidentialité</a>
-      <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/NGOUBADJAMBO-Richard" target="_blank" rel="noopener">GitHub</a>
+      <a href="mentions-legales" data-i18n="footer.legal">Mentions légales</a>
+      <a href="cgu" data-i18n="footer.cgu">CGU</a>
+      <button type="button" class="link-btn" data-consent-open data-i18n="footer.cookies">Gérer les cookies</button>
+      <a href="https://www.linkedin.com/in/richard-ngoubadjambo-239244325/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/NGOUBADJAMBO-Richard" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </div>
 </footer>
@@ -1946,12 +1955,12 @@
 <!-- CTA COLLANT MOBILE — bouton principal large, au pouce (loi de Fitts) -->
 <aside class="mobile-cta" aria-label="Contact rapide">
   <a href="#contact" class="btn-primary mobile-cta-main" data-i18n="nav.start">Démarrer un projet</a>
-  <a href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." class="mobile-cta-icon" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+  <a href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." class="mobile-cta-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
   <a href="tel:+24166198918" class="mobile-cta-icon" aria-label="Appeler"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
 </aside>
 
 <!-- BOUTON WHATSAPP FLOTTANT -->
-<a class="wa-fab" href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener" data-i18n-label="wa.fab" aria-label="Me contacter sur WhatsApp">
+<a class="wa-fab" href="https://wa.me/24174676741?text=Bonjour%20Richard%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener noreferrer" data-i18n-label="wa.fab" aria-label="Me contacter sur WhatsApp">
   <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
   <span class="wa-fab-text" data-i18n="wa.fab">Discutons sur WhatsApp</span>
 </a>
