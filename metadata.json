@@ -164,7 +164,7 @@
     {
       "id": "projects",
       "title": "Projets",
-      "content": "Vingt-six projets filtrables avec modales détaillées"
+      "content": "Vingt-sept projets filtrables avec modales détaillées"
     },
     {
       "id": "github-dashboard",
@@ -606,6 +606,18 @@
         "Événementiel"
       ],
       "link": "https://events-sporting.vercel.app/"
+    },
+    {
+      "id": "p30",
+      "name": "Cabinet dentaire Josué — Identité de marque",
+      "description": "Proposition d'identité pour le Cabinet dentaire Josué, sur trois valeurs : moderne, humaine, confiance. Le logo dessine une dent en bleu pétrole et vert d'eau, avec un sourire corail et une petite étoile, accompagnée de la signature « Votre sourire, notre engagement. ». La planche présente les déclinaisons, les icônes d'application, la palette, les typographies et des mises en situation au cabinet.",
+      "category": "branding",
+      "technologies": [
+        "Branding",
+        "Logo",
+        "Charte graphique",
+        "Santé"
+      ]
     }
   ],
   "i18n": {
@@ -658,7 +670,7 @@
   },
   "stats": {
     "experience": "3+",
-    "projects": "26",
+    "projects": "27",
     "domains": "6",
     "agency": 1,
     "languagesSpoken": [
