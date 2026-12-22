@@ -71,7 +71,7 @@ const i18n = {
     "sk.lang": "Langues & Soft Skills",
     "proj.tag": "PROJETS",
     "proj.title": "Ce que je construis.",
-    "proj.desc": "Vingt-quatre projets réalisés : direction technique chez Sporting 241, missions client en production, applications mobiles Flutter, plateformes e-commerce et SaaS, sites éditoriaux et documentation technique.",
+    "proj.desc": "Vingt-sept projets réalisés : direction technique chez Sporting 241, missions client en production, applications mobiles Flutter, plateformes e-commerce et SaaS, sites éditoriaux et documentation technique.",
     "filter.all": "Tous",
     "filter.mobile": "Mobile",
     "filter.web": "Web & plateformes",
@@ -303,6 +303,13 @@ const i18n = {
     "p26.desc": "Mini-jeu de quiz en JavaScript natif : 1 000 questions par langue, huit thèmes, trois niveaux avec minuteur et mode 2 joueurs, 100 % dans le navigateur.",
     "p27.name": "GitHub Pulse — Dashboard de données GitHub",
     "p27.desc": "Tableau de bord bilingue d'un compte GitHub : dépôts, indicateurs, langages et activité sur 12 mois, via un proxy Node.js qui garde le jeton côté serveur.",
+    "cat.identity": "Identité de marque",
+    "p28.name": "M.G.N CodeWave — Identité visuelle",
+    "p28.desc": "Planche d'identité complète de mon studio : logo et ses déclinaisons, palette, typographies, éléments graphiques, applications et sous-marque CodeWave Academy.",
+    "p29.name": "Events Sporting — Identité de marque",
+    "p29.desc": "Planche de marque de la plateforme d'événements sportifs de Sporting 241 : logo, palette, typographies, maquettes et déclinaisons terrain.",
+    "p30.name": "Cabinet dentaire Josué — Identité de marque",
+    "p30.desc": "Proposition de logo « Moderne · Humaine · Confiance » pour un cabinet dentaire : déclinaisons, icônes d'application, palette, typographies et mises en situation.",
     "cat.dms": "Mission client · Delta Manga Sécurité",
     "cat.showcase": "Site vitrine",
     "cat.game": "Jeu web",
@@ -383,7 +390,7 @@ const i18n = {
     "sk.lang": "Languages & Soft Skills",
     "proj.tag": "PROJECTS",
     "proj.title": "What I build.",
-    "proj.desc": "Twenty-four projects: technology leadership at Sporting 241, client missions in production, Flutter mobile apps, e-commerce and SaaS platforms, editorial sites and technical documentation.",
+    "proj.desc": "Twenty-seven projects: technology leadership at Sporting 241, client missions in production, Flutter mobile apps, e-commerce and SaaS platforms, editorial sites and technical documentation.",
     "filter.all": "All",
     "filter.mobile": "Mobile",
     "filter.web": "Web & platforms",
@@ -615,6 +622,13 @@ const i18n = {
     "p26.desc": "Quiz mini-game in plain JavaScript: 1,000 questions per language, eight themes, three timed levels and a 2-player mode, 100% in the browser.",
     "p27.name": "GitHub Pulse — GitHub data dashboard",
     "p27.desc": "Bilingual dashboard for a GitHub account: repositories, KPIs, languages and 12-month activity, through a Node.js proxy that keeps the token server-side.",
+    "cat.identity": "Brand identity",
+    "p28.name": "M.G.N CodeWave — Visual identity",
+    "p28.desc": "Full identity board for my studio: logo and its variants, palette, typefaces, graphic elements, applications and the CodeWave Academy sub-brand.",
+    "p29.name": "Events Sporting — Brand identity",
+    "p29.desc": "Brand board for Sporting 241's sports event platform: logo, palette, typefaces, mock-ups and on-site applications.",
+    "p30.name": "Josué Dental Practice — Brand identity",
+    "p30.desc": "“Modern · Human · Trust” logo proposal for a dental practice: variants, app icons, palette, typefaces and real-world mock-ups.",
     "cat.dms": "Client mission · Delta Manga Sécurité",
     "cat.showcase": "Showcase site",
     "cat.game": "Web game",
@@ -1750,6 +1764,94 @@ const projectData = {
       ],
     },
   },
+  p28: {
+    icon: "sparkle",
+    cat: { fr: "Identité de marque", en: "Brand identity" },
+    title: { fr: "M.G.N CodeWave — Identité visuelle", en: "M.G.N CodeWave — Visual identity" },
+    desc: {
+      fr: "Identité visuelle de M.G.N CodeWave, conçue de bout en bout : un ruban en forme de M qui porte la vague et le code. La planche réunit trois propositions de logo, les déclinaisons pour fond clair et sombre, la construction du logo, la palette, les typographies, les éléments graphiques, les applications sur supports et la sous-marque CodeWave Academy.",
+      en: "Visual identity for M.G.N CodeWave, designed end to end: an M-shaped ribbon that carries both the wave and the code. The board gathers three logo proposals, light and dark variants, the logo construction, palette, typefaces, graphic elements, applications on media and the CodeWave Academy sub-brand.",
+    },
+    tags: ["Branding", "Logo", "Charte graphique", "Figma"],
+    highlights: {
+      fr: [
+        "Logo principal, variante horizontale et version épurée",
+        "Déclinaisons couleur, blanche et monochrome, sur fond clair et sombre",
+        "Palette : bleu #0B5FFF, cyan #00D1FF, vert #00C896, bleu nuit #0A1F44, gris clair #F4F7FB",
+        "Typographies Montserrat (titres) et Poppins (textes courants)",
+        "Applications : cartes, textile, badge, signalétique, mobile, et sous-marque CodeWave Academy",
+      ],
+      en: [
+        "Main logo, horizontal variant and simplified version",
+        "Colour, white and monochrome variants, on light and dark backgrounds",
+        "Palette: blue #0B5FFF, cyan #00D1FF, green #00C896, navy #0A1F44, light grey #F4F7FB",
+        "Typefaces Montserrat (headings) and Poppins (body text)",
+        "Applications: cards, apparel, badge, signage, mobile, and the CodeWave Academy sub-brand",
+      ],
+    },
+    image: "assets/images/projects/codewave-identite.webp",
+    imageFull: "assets/images/projects/codewave-identite-full.webp",
+    imageAlt: "Planche d'identité visuelle de M.G.N CodeWave : logo, déclinaisons, palette, typographies et applications",
+  },
+  p29: {
+    icon: "sparkle",
+    cat: { fr: "Direction technique · Sporting 241", en: "Technology leadership · Sporting 241" },
+    title: { fr: "Events Sporting — Identité de marque", en: "Events Sporting — Brand identity" },
+    desc: {
+      fr: "Identité de marque d'Events Sporting, la plateforme de gestion d'événements sportifs de Sporting 241 : « Anticiper. Organiser. Réussir. » La planche définit le logo, l'icône seule et la version sombre, la palette, les typographies, les motifs, puis les maquettes du tableau de bord et du billet mobile, et les déclinaisons pour le jour de l'événement.",
+      en: "Brand identity for Events Sporting, Sporting 241's sports event management platform: “Anticipate. Organise. Succeed.” The board defines the logo, standalone icon and dark version, palette, typefaces and patterns, then the dashboard and mobile ticket mock-ups and the event-day applications.",
+    },
+    tags: ["Branding", "Logo", "UI design", "Événementiel"],
+    highlights: {
+      fr: [
+        "Logo principal, icône seule et version sombre",
+        "Palette : vert nuit #0B1714, vert lime #B8F23B, corail #FF704D",
+        "Typographies Sora (titres) et Inter (textes)",
+        "Maquettes du tableau de bord organisateur et du billet mobile à QR code",
+        "Déclinaisons : polo, badge staff, bracelet et visuel promotionnel",
+      ],
+      en: [
+        "Main logo, standalone icon and dark version",
+        "Palette: night green #0B1714, lime green #B8F23B, coral #FF704D",
+        "Typefaces Sora (headings) and Inter (body)",
+        "Mock-ups of the organiser dashboard and the QR-code mobile ticket",
+        "Applications: polo shirt, staff badge, wristband and promotional visual",
+      ],
+    },
+    image: "assets/images/projects/events-sporting-marque.webp",
+    imageFull: "assets/images/projects/events-sporting-marque-full.webp",
+    imageAlt: "Planche de marque Events Sporting : logo, palette, typographies, tableau de bord, billet mobile et déclinaisons",
+    link: "https://events-sporting.vercel.app/",
+  },
+  p30: {
+    icon: "sparkle",
+    cat: { fr: "Identité de marque", en: "Brand identity" },
+    title: { fr: "Cabinet dentaire Josué — Identité de marque", en: "Josué Dental Practice — Brand identity" },
+    desc: {
+      fr: "Proposition d'identité pour le Cabinet dentaire Josué, sur trois valeurs : moderne, humaine, confiance. Le logo dessine une dent en bleu pétrole et vert d'eau, avec un sourire corail et une petite étoile, accompagnée de la signature « Votre sourire, notre engagement. ». La planche présente les déclinaisons, les icônes d'application, la palette, les typographies et des mises en situation au cabinet.",
+      en: "Identity proposal for the Josué Dental Practice, built on three values: modern, human, trust. The logo draws a tooth in petrol blue and sea green, with a coral smile and a small star, paired with the tagline “Votre sourire, notre engagement.” (Your smile, our commitment). The board shows the variants, app icons, palette, typefaces and on-site mock-ups.",
+    },
+    tags: ["Branding", "Logo", "Charte graphique", "Santé"],
+    highlights: {
+      fr: [
+        "Versions couleur, monochrome sombre et blanche sur fond foncé",
+        "Icônes d'application et icône seule pour réseaux sociaux et tampon",
+        "Palette : bleu pétrole #17324D, vert d'eau #2F8F83, blanc cassé #F7F8F6, corail doux #D9574F, gris chaud #68737A",
+        "Typographies Montserrat SemiBold (titres, enseigne) et Source Sans 3 (texte courant)",
+        "Mises en situation : enseigne, accueil du cabinet et tenue du personnel",
+      ],
+      en: [
+        "Colour, dark monochrome and white-on-dark versions",
+        "App icons and a standalone icon for social media and stamps",
+        "Palette: petrol blue #17324D, sea green #2F8F83, off-white #F7F8F6, soft coral #D9574F, warm grey #68737A",
+        "Typefaces Montserrat SemiBold (headings, signage) and Source Sans 3 (body text)",
+        "Mock-ups: wall sign, reception area and staff uniform",
+      ],
+    },
+    image: "assets/images/projects/cabinet-josue-marque.webp",
+    imageFull: "assets/images/projects/cabinet-josue-marque-full.webp",
+    imageAlt: "Planche de logo du Cabinet dentaire Josué : logo, déclinaisons, icônes, palette, typographies et mises en situation",
+  },
 };
 
 function openModal(id) {
@@ -1765,7 +1867,16 @@ function openModal(id) {
     img.width = 1200;
     img.height = 750;
     img.decoding = "async";
-    thumb.appendChild(img);
+    if (d.imageFull) {
+      const a = document.createElement("a");
+      a.href = d.imageFull;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.className = "modal-thumb-zoom";
+      a.title = lang === "fr" ? "Voir la planche en grand" : "View the full board";
+      a.appendChild(img);
+      thumb.appendChild(a);
+    } else thumb.appendChild(img);
   } else {
     thumb.classList.remove("modal-thumb--img");
     thumb.innerHTML =

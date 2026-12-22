@@ -164,7 +164,7 @@
     {
       "id": "projects",
       "title": "Projets",
-      "content": "Vingt-quatre projets filtrables avec modales détaillées"
+      "content": "Vingt-sept projets filtrables avec modales détaillées"
     },
     {
       "id": "github-dashboard",
@@ -581,6 +581,43 @@
         "Product Ops"
       ],
       "link": "https://ngoubadjambo-richard.github.io/CodeWave/"
+    },
+    {
+      "id": "p28",
+      "name": "M.G.N CodeWave — Identité visuelle",
+      "description": "Identité visuelle de M.G.N CodeWave, conçue de bout en bout : un ruban en forme de M qui porte la vague et le code. La planche réunit trois propositions de logo, les déclinaisons pour fond clair et sombre, la construction du logo, la palette, les typographies, les éléments graphiques, les applications sur supports et la sous-marque CodeWave Academy.",
+      "category": "branding",
+      "technologies": [
+        "Branding",
+        "Logo",
+        "Charte graphique",
+        "Figma"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Events Sporting — Identité de marque",
+      "description": "Identité de marque d'Events Sporting, la plateforme de gestion d'événements sportifs de Sporting 241 : « Anticiper. Organiser. Réussir. » La planche définit le logo, l'icône seule et la version sombre, la palette, les typographies, les motifs, puis les maquettes du tableau de bord et du billet mobile, et les déclinaisons pour le jour de l'événement.",
+      "category": "branding",
+      "technologies": [
+        "Branding",
+        "Logo",
+        "UI design",
+        "Événementiel"
+      ],
+      "link": "https://events-sporting.vercel.app/"
+    },
+    {
+      "id": "p30",
+      "name": "Cabinet dentaire Josué — Identité de marque",
+      "description": "Proposition d'identité pour le Cabinet dentaire Josué, sur trois valeurs : moderne, humaine, confiance. Le logo dessine une dent en bleu pétrole et vert d'eau, avec un sourire corail et une petite étoile, accompagnée de la signature « Votre sourire, notre engagement. ». La planche présente les déclinaisons, les icônes d'application, la palette, les typographies et des mises en situation au cabinet.",
+      "category": "branding",
+      "technologies": [
+        "Branding",
+        "Logo",
+        "Charte graphique",
+        "Santé"
+      ]
     }
   ],
   "i18n": {
@@ -633,7 +670,7 @@
   },
   "stats": {
     "experience": "3+",
-    "projects": "20",
+    "projects": "27",
     "domains": "6",
     "agency": 1,
     "languagesSpoken": [
@@ -680,9 +717,9 @@
   ],
   "metadata": {
     "created": "2024-01-15",
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "version": "1.0.0",
-    "lastReviewDate": "2026-12-16",
-    "nextReviewDate": "2027-03-16"
+    "lastReviewDate": "2026-12-22",
+    "nextReviewDate": "2027-03-22"
   }
 }

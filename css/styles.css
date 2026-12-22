@@ -4663,3 +4663,10 @@ body.subpage main {
   .aurora span:nth-child(4) { background: radial-gradient(circle, var(--aurora-4), transparent 68%); }
   .aurora span:nth-child(5) { background: radial-gradient(circle, var(--aurora-5), transparent 68%); }
 }
+
+/* Planches de marque : l'image de la modale ouvre la planche en pleine resolution. */
+.modal-thumb-zoom {
+  display: block;
+  height: 100%;
+  cursor: zoom-in;
+}
