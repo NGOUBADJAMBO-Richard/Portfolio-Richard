@@ -800,13 +800,28 @@ document.getElementById("themeToggle").addEventListener("click", () => {
 });
 
 // PROJECT FILTERS
+// Compteurs derives des cartes : ils restent justes a chaque ajout de projet.
+(function updateProjectCounts() {
+  const cards = [...document.querySelectorAll(".project-card")];
+  document.querySelectorAll("[data-project-count]").forEach((el) => {
+    el.textContent = String(cards.length);
+  });
+  document.querySelectorAll(".filter-tab").forEach((tab) => {
+    const f = tab.getAttribute("data-filter");
+    const n = f === "all" ? cards.length : cards.filter((c) => c.getAttribute("data-cat") === f).length;
+    const out = tab.querySelector(".filter-count");
+    if (out) out.textContent = String(n);
+  });
+})();
+
 document.getElementById("filterTabs").addEventListener("click", (e) => {
-  if (!e.target.classList.contains("filter-tab")) return;
+  const tab = e.target.closest(".filter-tab");
+  if (!tab) return;
   document
     .querySelectorAll(".filter-tab")
     .forEach((t) => t.classList.remove("active"));
-  e.target.classList.add("active");
-  const filter = e.target.getAttribute("data-filter");
+  tab.classList.add("active");
+  const filter = tab.getAttribute("data-filter");
   document.querySelectorAll(".project-card").forEach((card) => {
     if (filter === "all" || card.getAttribute("data-cat") === filter) {
       card.classList.remove("hidden");
@@ -2300,7 +2315,7 @@ function initFilterMotion() {
   if (!grid || !tabs) return;
 
   tabs.addEventListener("click", (e) => {
-    if (!e.target.classList.contains("filter-tab")) return;
+    if (!e.target.closest(".filter-tab")) return;
     if (prefersReducedMotion.matches) return;
 
     // Le gestionnaire d'origine a deja pose .hidden au moment ou celui-ci
