@@ -164,7 +164,7 @@
     {
       "id": "projects",
       "title": "Projets",
-      "content": "Vingt-sept projets filtrables avec modales détaillées"
+      "content": "Vingt-neuf projets filtrables avec modales détaillées"
     },
     {
       "id": "github-dashboard",
@@ -302,6 +302,19 @@
         "Inscriptions"
       ],
       "link": "https://events-sporting.vercel.app/"
+    },
+    {
+      "id": "p31",
+      "name": "Sporting Connect — Plateforme de gestion sportive",
+      "description": "Sporting Connect aide les clubs, associations, ligues et fédérations sportives à gérer leur organisation au quotidien. Le site présente les modules, les formules et un annuaire, et ouvre l'inscription : en trois étapes, une organisation crée son compte, se paramètre avec un assistant et invite ses dirigeants avec un rôle adapté. La plateforme est pensée pour rester rapide même avec une connexion faible.",
+      "category": "client",
+      "technologies": [
+        "Plateforme web",
+        "SaaS",
+        "Cloudflare Workers",
+        "Sport"
+      ],
+      "link": "https://sporting-connect-web.mgncodewave18.workers.dev/"
     },
     {
       "id": "p22",
@@ -618,6 +631,19 @@
         "Charte graphique",
         "Santé"
       ]
+    },
+    {
+      "id": "p32",
+      "name": "Sporting Connect — Identité de marque",
+      "description": "Identité de marque de Sporting Connect, la plateforme de gestion des organisations sportives. La planche réunit le logo, un athlète en mouvement en bleu marine et orange, ses variantes, la palette, la typographie, les valeurs et les modules clés, ainsi que les maquettes du site sur ordinateur et mobile. Signature : « Gérer • Connecter • Développer ».",
+      "category": "branding",
+      "technologies": [
+        "Branding",
+        "Logo",
+        "Charte graphique",
+        "Sport"
+      ],
+      "link": "https://sporting-connect-web.mgncodewave18.workers.dev/"
     }
   ],
   "i18n": {
@@ -670,7 +696,7 @@
   },
   "stats": {
     "experience": "3+",
-    "projects": "27",
+    "projects": "29",
     "domains": "6",
     "agency": 1,
     "languagesSpoken": [
@@ -717,9 +743,9 @@
   ],
   "metadata": {
     "created": "2024-01-15",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "version": "1.0.0",
-    "lastReviewDate": "2026-12-22",
-    "nextReviewDate": "2027-03-22"
+    "lastReviewDate": "2026-12-23",
+    "nextReviewDate": "2027-03-23"
   }
 }
