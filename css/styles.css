@@ -4670,3 +4670,14 @@ body.subpage main {
   height: 100%;
   cursor: zoom-in;
 }
+
+/* Nombre de projets par filtre, discret a cote du libelle. */
+.filter-count {
+  margin-left: 0.3em;
+  font-size: 0.75em;
+  font-weight: 500;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.filter-count::before { content: "("; }
+.filter-count::after { content: ")"; }
