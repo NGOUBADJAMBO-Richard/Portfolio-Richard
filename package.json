@@ -6,10 +6,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "check": "node tools/check.js && npx html-validate index.html",
-    "sync:metadata": "node tools/sync-metadata.js",
-    "build:jsonld": "node tools/build-jsonld.js",
-    "sync:all": "node tools/sync-metadata.js && node tools/build-jsonld.js && node tools/check.js"
+    "check": "node tools/check.js && npx html-validate index.html"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

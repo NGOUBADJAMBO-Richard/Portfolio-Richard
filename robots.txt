@@ -21,4 +21,4 @@ Disallow: /docs/
 User-agent: archive.org_bot
 Disallow: /
 
-Sitemap: https://portfolio-richard.vercel.app/sitemap.xml
+Sitemap: https://ngoubadjambo-richard.github.io/Portfolio-Richard/sitemap.xml

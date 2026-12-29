@@ -4,7 +4,7 @@ Site vitrine bilingue (FR/EN) d'un ingénieur fullstack et mobile. Page unique,
 sans framework : HTML, CSS et JavaScript natifs, servis par un petit serveur
 Express en développement.
 
-- **En ligne** : https://portfolio-richard.vercel.app
+- **En ligne** : https://ngoubadjambo-richard.github.io/Portfolio-Richard
 - **Auteur** : Richard NGOUBADJAMBO — Fondateur M.G.N CodeWave
 - **Licence** : MIT
 
@@ -26,33 +26,24 @@ variable d'environnement n'est nécessaire.
 | ----------------------- | ------------------------------------------------------------------------- |
 | `npm start`             | Sert le site en local                                                     |
 | `npm run check`         | Vérifie la cohérence interne, puis valide le HTML                         |
-| `npm run sync:metadata` | Régénère projets et statistiques de `metadata.json` depuis `index.html`   |
-| `npm run build:jsonld`  | Régénère le bloc JSON-LD depuis `metadata.json` et la FAQ de la page      |
-| `npm run sync:all`      | Les trois précédents, dans l'ordre. **À lancer avant chaque livraison.**  |
 
-`npm run check` sort en code 1 si une clé de traduction manque d'un côté, si une
-fiche projet n'a pas de données, ou si une icône référencée est absente du
-sprite. Utilisable tel quel en CI.
+`npm run check` contrôle la page d'accueil (traductions, fichiers, numérotation
+des projets, ancres) et sort en code 1 en cas d'erreur.
 
-## Arborescence
+## Page d'accueil
 
-```
-Portfolio-Richard/
-├── index.html            Page unique, bilingue, avec le sprite d'icônes
-├── server.js             Serveur statique de développement
-├── css/styles.css        Toute la mise en forme (design system compris)
-├── js/
-│   ├── main.js           i18n, thème, filtres, modales, animations
-│   └── env.js            Détection d'environnement côté client
-├── tools/
-│   ├── check.js          Contrôles de cohérence
-│   ├── sync-metadata.js  metadata.json ← index.html
-│   └── build-jsonld.js   JSON-LD ← metadata.json + FAQ
-├── assets/images/        Portrait, logos, favicon
-├── metadata.json         Fiche descriptive du site (non chargée à l'exécution)
-├── sitemap.xml           Onze URLs d'ancrage
-└── vercel.json           Réécriture de toutes les routes vers index.html
-```
+- `index.html` : tout le contenu. Le français est dans le HTML, l'anglais dans
+  l'attribut `data-en` du même élément.
+- `css/world.css` : styles et couleurs (variables en tête de fichier).
+- `js/world.js` : décor 3D en WebGL2, sans bibliothèque.
+
+Sans WebGL2, avec « mouvement réduit » ou l'économie de données, la page reste
+un document normal. Le visiteur peut aussi choisir « Version légère ».
+
+**Ajouter un projet** : copier une `<section class="panel work">`, changer
+l'`id`, la couleur `data-color` et les textes, puis ajouter la capture en deux
+tailles, `nom.webp` (1280×800) et `nom-sm.webp` (640×400). Ajuster « n sur N »
+et ajouter la carte dans la liste `#allProjects`.
 
 ## Mise à jour de décembre 2026
 
