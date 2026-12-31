@@ -115,7 +115,7 @@
     );
     ring.classList.toggle("end", i === N - 1);
   };
-  main.style.height = `${N * 90}vh`;
+  main.style.height = `${N * 70}vh`;
   const span = () => Math.max(1, root.scrollHeight - innerHeight);
   const where = () => (scrollY / span()) * (N - 1);
   function goTo(i, instant) {
